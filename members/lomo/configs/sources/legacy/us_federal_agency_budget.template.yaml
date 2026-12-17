@@ -1,0 +1,32 @@
+datasets:
+- dataset_id: us_federal_agency_budget
+  domain: government_budget
+  language: en
+  path: data/raw/legacy/us_federal_agency_budget_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    agency_id: agency_id
+    agency_abbreviation: abbreviation
+    agency_name: agency_name
+    fiscal_year: active_fy
+    fiscal_quarter: active_fq
+    outlay_amount: outlay_amount
+    obligated_amount: obligated_amount
+    budget_authority_amount: budget_authority_amount
+    budget_share: percentage_of_total_budget_authority
+  types:
+    fiscal_year: integer
+    fiscal_quarter: integer
+    outlay_amount: number
+    obligated_amount: number
+    budget_authority_amount: number
+    budget_share: number
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_sha256: adb089838584b1640ec415fd084f9abc8c743aaf547dc78b2842fd5620d4ea76
+    sample_sha256: adb089838584b1640ec415fd084f9abc8c743aaf547dc78b2842fd5620d4ea76
+    sample_method: first_200_rows_without_value_synthesis
+  id_column: agency_id
+  record_key_column: agency_id

@@ -1,0 +1,27 @@
+datasets:
+- dataset_id: uci_bank_marketing
+  domain: bank_marketing
+  language: en
+  path: data/source/tables/public/bank_marketing_uci_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    client_age: age
+    occupation: job
+    marital_status: marital
+    education_level: education
+    account_balance_eur: balance
+    housing_loan: housing
+    personal_loan: loan
+    contact_method: contact
+    previous_campaign_outcome: poutcome
+    term_deposit_subscribed: y
+  types:
+    client_age: integer
+    account_balance_eur: integer
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_source: https://archive.ics.uci.edu/dataset/222/bank+marketing
+    license: CC BY 4.0
+    sample_sha256: 1cd2c73c180d137706aaf5e97cf9362e4a50a932f41a202bbd04fcb4115aee27

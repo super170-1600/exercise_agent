@@ -1,0 +1,27 @@
+datasets:
+- dataset_id: chicago_building_permits
+  domain: building_permit
+  language: en
+  path: data/source/tables/public/building_permits_chicago_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    permit_id: permit_
+    permit_status: permit_status
+    permit_type: permit_type
+    review_type: review_type
+    application_date: application_start_date
+    issue_date: issue_date
+    work_type: work_type
+    work_description: work_description
+    total_fee: total_fee
+  types:
+    total_fee: number
+  required_fields: []
+  limit: 200
+  id_column: id
+  record_key_column: permit_
+  metadata:
+    upstream_source: https://data.cityofchicago.org/resource/ydr8-5enu.csv?$limit=200
+    license: City of Chicago Data Portal Terms of Use
+    sample_sha256: 5cf38cb947d154288dfb2c129dc1e8f594ef170c19e702ee4e8266fd503565b0

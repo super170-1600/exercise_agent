@@ -1,0 +1,89 @@
+datasets:
+- dataset_id: uci_adult_income
+  domain: census_income
+  language: en
+  path: data/raw/public/adult_income_uci_400.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    client_age: age
+    workclass: workclass
+    education_level: education
+    education_years: education-num
+    marital_status: marital-status
+    occupation: occupation
+    race: race
+    gender: sex
+    weekly_hours: hours-per-week
+    income_class: income
+  types:
+    client_age: integer
+    education_years: integer
+    weekly_hours: integer
+  required_fields: []
+  limit: 400
+  metadata:
+    upstream_source: UCI
+    license: CC0 (UCI adult)
+- dataset_id: uci_bike_sharing
+  domain: bike_sharing
+  language: en
+  path: data/raw/public/bike_sharing_uci_400.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    record_date: dteday
+    season: season
+    holiday: holiday
+    weekday: weekday
+    weather_condition: weathersit
+    temperature_c: temp
+    humidity: hum
+    wind_speed: windspeed
+    casual_rentals: casual
+    registered_rentals: registered
+    total_rentals: cnt
+  types:
+    season: integer
+    holiday: integer
+    weekday: integer
+    weather_condition: integer
+    temperature_c: number
+    humidity: number
+    wind_speed: number
+    casual_rentals: integer
+    registered_rentals: integer
+    total_rentals: integer
+  required_fields: []
+  limit: 400
+  metadata:
+    upstream_source: UCI
+    license: UCI
+- dataset_id: uci_abalone
+  domain: abalone
+  language: en
+  path: data/raw/public/abalone_uci_400.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    sex: Sex
+    shell_length: Length
+    shell_diameter: Diameter
+    shell_height: Height
+    whole_weight: Whole weight
+    shucked_weight: Shucked weight
+    shell_weight: Shell weight
+    age_rings: Rings
+  types:
+    shell_length: number
+    shell_diameter: number
+    shell_height: number
+    whole_weight: number
+    shucked_weight: number
+    shell_weight: number
+    age_rings: integer
+  required_fields: []
+  limit: 400
+  metadata:
+    upstream_source: UCI
+    license: UCI

@@ -1,0 +1,34 @@
+datasets:
+- dataset_id: sports_player_season
+  domain: sports_player_season
+  language: en
+  path: data/raw/legacy/sports_player_season_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    player_id: player_id
+    player_name: player_name
+    season: season
+    team: team
+    position: position
+    games_played: games_played
+    points_per_game: points_per_game
+    assists_per_game: assists_per_game
+    rebounds_per_game: rebounds_per_game
+    salary_million_usd: salary_million_usd
+    all_star: all_star
+  types:
+    games_played: integer
+    points_per_game: number
+    assists_per_game: number
+    rebounds_per_game: number
+    salary_million_usd: number
+    all_star: boolean
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_sha256: 053c0282350dcb763043318e9db44378149f22c436c05fca1b119fc3cb18d039
+    sample_sha256: 9db47fe680d0dbdbb518cb717cb746d3c4be082855249cf028acbc2daf266000
+    sample_method: first_200_rows_without_value_synthesis
+  id_column: player_id
+  record_key_column: player_id

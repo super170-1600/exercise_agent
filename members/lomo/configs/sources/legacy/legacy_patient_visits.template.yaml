@@ -1,0 +1,35 @@
+datasets:
+- dataset_id: legacy_patient_visits
+  domain: patient_visit
+  language: en
+  path: data/raw/legacy/legacy_patient_visits_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    patient_id: Patient Id
+    admission_date: Patient Admission Date
+    admission_time: Patient Admission Time
+    gender: Patient Gender
+    age: Patient Age
+    race: Patient Race
+    referred_department: Department Referral
+    admitted: Patient Admission Flag
+    satisfaction_score: Patient Satisfaction Score
+    wait_time: Patient Waittime
+  types:
+    age: integer
+    admitted: boolean
+    satisfaction_score: number
+    wait_time: integer
+  required_fields: []
+  limit: 200
+  value_maps:
+    admitted:
+      Admission: true
+      Not Admission: false
+  metadata:
+    upstream_sha256: 2707a1eba258b6b37c356cd08f3ae863d7451ce8699794e32a6d89f77003ad7b
+    sample_sha256: 6c426c7e78caf3c04a9ae63be8f0f34fdadfe8eb87f6deeb9dfb4d01c0717e46
+    sample_method: first_200_rows_without_value_synthesis
+  id_column: Patient Id
+  record_key_column: Patient Id

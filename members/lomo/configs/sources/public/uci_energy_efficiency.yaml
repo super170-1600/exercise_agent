@@ -1,0 +1,34 @@
+datasets:
+- dataset_id: uci_energy_efficiency
+  domain: energy_efficiency
+  encoding: utf-8
+  field_map:
+    cooling_load: cooling_load
+    glazing_area: glazing_area
+    glazing_area_distribution: glazing_area_distribution
+    heating_load: heating_load
+    height: height
+    orientation: orientation
+    relative_compactness: relative_compactness
+    roof_area: roof_area
+    surface_area: surface_area
+    wall_area: wall_area
+  format: csv
+  language: en
+  limit: 500
+  metadata:
+    domain_cn: building energy efficiency
+    upstream_source: UCI archive
+  path: data/raw/public/energy_efficiency_uci_full.csv
+  required_fields: []
+  types:
+    cooling_load: number
+    glazing_area: number
+    glazing_area_distribution: number
+    heating_load: number
+    height: number
+    orientation: number
+    relative_compactness: number
+    roof_area: number
+    surface_area: number
+    wall_area: number

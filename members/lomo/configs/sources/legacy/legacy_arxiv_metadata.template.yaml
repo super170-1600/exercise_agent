@@ -1,0 +1,31 @@
+datasets:
+- dataset_id: legacy_arxiv_metadata
+  domain: research_paper
+  language: en
+  path: data/raw/legacy/legacy_arxiv_metadata_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    paper_id: id
+    title: title
+    category: category
+    category_code: category_code
+    published_date: published_date
+    updated_date: updated_date
+    authors: authors
+    first_author: first_author
+    summary: summary
+    summary_word_count: summary_word_count
+  types:
+    summary_word_count: integer
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_sha256: c82f4f3354d952f1bf73a06bf8f667acc0d94ebf3fde315c977c02d221b5d551
+    sample_sha256: e1255cf44cffc0a3722413fb0fa4283b3f6892d01ed9c407788335963f0b59e3
+    sample_method: first_200_rows_without_value_synthesis
+  transforms:
+    authors: python_list_join
+    first_author: strip_quotes
+  id_column: id
+  record_key_column: id

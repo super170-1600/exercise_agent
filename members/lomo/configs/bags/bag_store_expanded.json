@@ -1,0 +1,1323 @@
+{
+  "absences": {
+    "pool_id": "bag_absences",
+    "expressions": [
+      "absence",
+      "their absence"
+    ],
+    "counts": [
+      536,
+      2
+    ],
+    "probs": [
+      0.9962825278810409,
+      0.0037174721189591076
+    ],
+    "observed_count": 2,
+    "total_occurrences": 538
+  },
+  "alcohol": {
+    "pool_id": "bag_alcohol",
+    "expressions": [
+      "alcohol",
+      "alcohol level"
+    ],
+    "counts": [
+      706,
+      22
+    ],
+    "probs": [
+      0.9697802197802198,
+      0.03021978021978022
+    ],
+    "observed_count": 2,
+    "total_occurrences": 728
+  },
+  "benzene": {
+    "pool_id": "bag_benzene",
+    "expressions": [
+      "benzene concentration",
+      "benzene",
+      "benzene level",
+      "benzene reading",
+      "benzene measurement",
+      "benzene value",
+      "benzene result",
+      "benzene amount",
+      "benzene content",
+      "benzene metric",
+      "benzene observation"
+    ],
+    "counts": [
+      948,
+      107,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "probs": [
+      0.8761552680221811,
+      0.0988909426987061,
+      0.0027726432532347504,
+      0.0027726432532347504,
+      0.0027726432532347504,
+      0.0027726432532347504,
+      0.0027726432532347504,
+      0.0027726432532347504,
+      0.0027726432532347504,
+      0.0027726432532347504,
+      0.0027726432532347504
+    ],
+    "observed_count": 11,
+    "total_occurrences": 1082,
+    "provenance": {
+      "llm_generated_count": 9
+    }
+  },
+  "carbon_monoxide": {
+    "pool_id": "bag_carbon_monoxide",
+    "expressions": [
+      "carbon monoxide level",
+      "carbon monoxide",
+      "co reading",
+      "carbon monoxide measurement",
+      "co concentration",
+      "carbon monoxide value",
+      "co amount",
+      "carbon monoxide data point",
+      "co metric",
+      "carbon monoxide observation",
+      "co record"
+    ],
+    "counts": [
+      1025,
+      70,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "probs": [
+      0.9135472370766489,
+      0.062388591800356503,
+      0.00267379679144385,
+      0.00267379679144385,
+      0.00267379679144385,
+      0.00267379679144385,
+      0.00267379679144385,
+      0.00267379679144385,
+      0.00267379679144385,
+      0.00267379679144385,
+      0.00267379679144385
+    ],
+    "observed_count": 11,
+    "total_occurrences": 1122,
+    "provenance": {
+      "llm_generated_count": 9
+    }
+  },
+  "chlorides": {
+    "pool_id": "bag_chlorides",
+    "expressions": [
+      "chloride",
+      "chloride level"
+    ],
+    "counts": [
+      681,
+      40
+    ],
+    "probs": [
+      0.9445214979195562,
+      0.05547850208044383
+    ],
+    "observed_count": 2,
+    "total_occurrences": 721
+  },
+  "cholesterol": {
+    "pool_id": "bag_cholesterol",
+    "expressions": [
+      "his cholesterol level",
+      "her cholesterol",
+      "cholesterol level",
+      "his cholesterol",
+      "cholesterol",
+      "her cholesterol level"
+    ],
+    "counts": [
+      264,
+      126,
+      103,
+      89,
+      65,
+      54
+    ],
+    "probs": [
+      0.37660485021398005,
+      0.1797432239657632,
+      0.14693295292439373,
+      0.12696148359486448,
+      0.09272467902995721,
+      0.07703281027104136
+    ],
+    "observed_count": 6,
+    "total_occurrences": 701
+  },
+  "citric_acid": {
+    "pool_id": "bag_citric_acid",
+    "expressions": [
+      "citric acid level",
+      "citric acid",
+      "its citric acid"
+    ],
+    "counts": [
+      464,
+      136,
+      43
+    ],
+    "probs": [
+      0.7216174183514774,
+      0.2115085536547434,
+      0.06687402799377916
+    ],
+    "observed_count": 3,
+    "total_occurrences": 643
+  },
+  "contact_method": {
+    "pool_id": "bag_contact_method",
+    "expressions": [
+      "contact method",
+      "contact method was also unknown",
+      "their contact method",
+      "present contact method",
+      "method",
+      "his contact method"
+    ],
+    "counts": [
+      32,
+      6,
+      5,
+      4,
+      4,
+      2
+    ],
+    "probs": [
+      0.6037735849056604,
+      0.11320754716981132,
+      0.09433962264150944,
+      0.07547169811320754,
+      0.07547169811320754,
+      0.03773584905660377
+    ],
+    "observed_count": 6,
+    "total_occurrences": 53
+  },
+  "density": {
+    "pool_id": "bag_density",
+    "expressions": [
+      "density",
+      "density ph"
+    ],
+    "counts": [
+      755,
+      2
+    ],
+    "probs": [
+      0.9973579920739762,
+      0.002642007926023778
+    ],
+    "observed_count": 2,
+    "total_occurrences": 757
+  },
+  "diagnosis": {
+    "pool_id": "bag_diagnosis",
+    "expressions": [
+      "diagnosis",
+      "final diagnosis",
+      "overall diagnosis"
+    ],
+    "counts": [
+      249,
+      78,
+      5
+    ],
+    "probs": [
+      0.75,
+      0.23493975903614459,
+      0.015060240963855422
+    ],
+    "observed_count": 3,
+    "total_occurrences": 332
+  },
+  "education_level": {
+    "pool_id": "bag_education_level",
+    "expressions": [
+      "tertiary education level",
+      "education level",
+      "unknown education level",
+      "primary education level",
+      "secondary education level",
+      "his education level"
+    ],
+    "counts": [
+      44,
+      8,
+      5,
+      4,
+      3,
+      1
+    ],
+    "probs": [
+      0.676923076923077,
+      0.12307692307692308,
+      0.07692307692307693,
+      0.06153846153846154,
+      0.046153846153846156,
+      0.015384615384615385
+    ],
+    "observed_count": 6,
+    "total_occurrences": 65
+  },
+  "exercise_angina": {
+    "pool_id": "bag_exercise_angina",
+    "expressions": [
+      "did not experience exercise-induced angina",
+      "angina",
+      "exercise angina",
+      "exercise induced angina",
+      "no exercise-induced angina"
+    ],
+    "counts": [
+      381,
+      12,
+      10,
+      9,
+      2
+    ],
+    "probs": [
+      0.9202898550724637,
+      0.028985507246376812,
+      0.024154589371980676,
+      0.021739130434782608,
+      0.004830917874396135
+    ],
+    "observed_count": 5,
+    "total_occurrences": 414
+  },
+  "family_support": {
+    "pool_id": "bag_family_support",
+    "expressions": [
+      "family support",
+      "family also did not provide support",
+      "support but family",
+      "not family support",
+      "support and family",
+      "support",
+      "support but no family",
+      "no family support",
+      "support no family",
+      "support but had family",
+      "no school or family support",
+      "support while receiving family",
+      "support but with family",
+      "support from family",
+      "family did not provide educational support",
+      "support but not family",
+      "support though family"
+    ],
+    "counts": [
+      28,
+      17,
+      16,
+      10,
+      9,
+      8,
+      7,
+      6,
+      6,
+      5,
+      4,
+      3,
+      3,
+      3,
+      2,
+      2,
+      1
+    ],
+    "probs": [
+      0.2153846153846154,
+      0.13076923076923078,
+      0.12307692307692308,
+      0.07692307692307693,
+      0.06923076923076923,
+      0.06153846153846154,
+      0.05384615384615385,
+      0.046153846153846156,
+      0.046153846153846156,
+      0.038461538461538464,
+      0.03076923076923077,
+      0.023076923076923078,
+      0.023076923076923078,
+      0.023076923076923078,
+      0.015384615384615385,
+      0.015384615384615385,
+      0.007692307692307693
+    ],
+    "observed_count": 17,
+    "total_occurrences": 130
+  },
+  "final_grade": {
+    "pool_id": "bag_final_grade",
+    "expressions": [
+      "final grade",
+      "first grade",
+      "second grade",
+      "second grade was and final grade",
+      "their first grade",
+      "their final grade",
+      "second grade and final grade",
+      "grade",
+      "grade was and final grade",
+      "grade of but their final grade",
+      "grade was and their final grade",
+      "grade of and final grade",
+      "second grade but final grade",
+      "second grade yet final grade"
+    ],
+    "counts": [
+      770,
+      462,
+      231,
+      118,
+      106,
+      39,
+      34,
+      29,
+      6,
+      6,
+      6,
+      4,
+      4,
+      2
+    ],
+    "probs": [
+      0.42377545404512934,
+      0.2542652724270776,
+      0.1271326362135388,
+      0.06494221243808475,
+      0.058337919647771054,
+      0.02146395156851954,
+      0.018712162905888827,
+      0.015960374243258118,
+      0.003302146395156852,
+      0.003302146395156852,
+      0.003302146395156852,
+      0.002201430930104568,
+      0.002201430930104568,
+      0.001100715465052284
+    ],
+    "observed_count": 14,
+    "total_occurrences": 1817
+  },
+  "first_grade": {
+    "pool_id": "bag_first_grade",
+    "expressions": [
+      "final grade",
+      "first grade",
+      "second grade",
+      "their first grade",
+      "first grade was second grade",
+      "their first grade was second grade",
+      "first and second grade",
+      "their final grade",
+      "first period grade",
+      "grade",
+      "their first period grade"
+    ],
+    "counts": [
+      699,
+      444,
+      244,
+      102,
+      72,
+      70,
+      54,
+      45,
+      42,
+      40,
+      2
+    ],
+    "probs": [
+      0.38533627342888643,
+      0.24476295479603086,
+      0.1345093715545755,
+      0.05622932745314223,
+      0.03969128996692393,
+      0.03858875413450937,
+      0.029768467475192944,
+      0.024807056229327454,
+      0.023153252480705624,
+      0.022050716648291068,
+      0.0011025358324145535
+    ],
+    "observed_count": 11,
+    "total_occurrences": 1814
+  },
+  "fixed_acidity": {
+    "pool_id": "bag_fixed_acidity",
+    "expressions": [
+      "fixed acidity",
+      "acidity",
+      "fixed acidity of volatile acidity",
+      "its fixed acidity",
+      "its fixed acidity is volatile acidity",
+      "fixed acidity volatile acidity"
+    ],
+    "counts": [
+      716,
+      712,
+      44,
+      1,
+      1,
+      1
+    ],
+    "probs": [
+      0.48542372881355933,
+      0.48271186440677966,
+      0.029830508474576273,
+      0.0006779661016949153,
+      0.0006779661016949153,
+      0.0006779661016949153
+    ],
+    "observed_count": 6,
+    "total_occurrences": 1475
+  },
+  "housing_loan": {
+    "pool_id": "bag_housing_loan",
+    "expressions": [
+      "no housing loan",
+      "housing loan",
+      "loan",
+      "does not have housing loan",
+      "did not have housing loan",
+      "do not have housing loan",
+      "housing loan no personal loan",
+      "housing nor personal loan"
+    ],
+    "counts": [
+      142,
+      51,
+      33,
+      10,
+      8,
+      3,
+      2,
+      1
+    ],
+    "probs": [
+      0.568,
+      0.204,
+      0.132,
+      0.04,
+      0.032,
+      0.012,
+      0.008,
+      0.004
+    ],
+    "observed_count": 8,
+    "total_occurrences": 250
+  },
+  "internet_access": {
+    "pool_id": "bag_internet_access",
+    "expressions": [
+      "no internet access",
+      "internet access",
+      "no internet access at home"
+    ],
+    "counts": [
+      70,
+      13,
+      9
+    ],
+    "probs": [
+      0.7608695652173914,
+      0.14130434782608695,
+      0.09782608695652174
+    ],
+    "observed_count": 3,
+    "total_occurrences": 92
+  },
+  "max_heart_rate": {
+    "pool_id": "bag_max_heart_rate",
+    "expressions": [
+      "his maximum heart rate",
+      "her maximum heart rate",
+      "maximum heart rate"
+    ],
+    "counts": [
+      439,
+      195,
+      31
+    ],
+    "probs": [
+      0.6601503759398496,
+      0.2932330827067669,
+      0.04661654135338346
+    ],
+    "observed_count": 3,
+    "total_occurrences": 665
+  },
+  "measurement_time": {
+    "pool_id": "bag_measurement_time",
+    "expressions": [
+      "that time"
+    ],
+    "counts": [
+      2
+    ],
+    "probs": [
+      1.0
+    ],
+    "observed_count": 1,
+    "total_occurrences": 2
+  },
+  "nitrogen_oxides": {
+    "pool_id": "bag_nitrogen_oxides",
+    "expressions": [
+      "nitrogen oxide",
+      "nitrogen oxide level",
+      "nitrogen oxide reading",
+      "nitrogen oxide temperature",
+      "nitrogen oxide concentration",
+      "nox level",
+      "oxide of nitrogen",
+      "nitrogen oxide readings",
+      "nox concentration",
+      "nitrogen oxide measurements",
+      "nox emission",
+      "nitrogen oxide data",
+      "nox value",
+      "nitrogen oxide amount"
+    ],
+    "counts": [
+      577,
+      384,
+      156,
+      6,
+      4,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "probs": [
+      0.5,
+      0.3327556325823224,
+      0.13518197573656845,
+      0.005199306759098787,
+      0.0034662045060658577,
+      0.0025996533795493936,
+      0.0025996533795493936,
+      0.0025996533795493936,
+      0.0025996533795493936,
+      0.0025996533795493936,
+      0.0025996533795493936,
+      0.0025996533795493936,
+      0.0025996533795493936,
+      0.0025996533795493936
+    ],
+    "observed_count": 14,
+    "total_occurrences": 1154,
+    "provenance": {
+      "llm_generated_count": 9
+    }
+  },
+  "occupation": {
+    "pool_id": "bag_occupation",
+    "expressions": [
+      "blue-collar occupation",
+      "management occupation",
+      "occupation",
+      "unknown occupation"
+    ],
+    "counts": [
+      8,
+      5,
+      4,
+      1
+    ],
+    "probs": [
+      0.4444444444444444,
+      0.2777777777777778,
+      0.2222222222222222,
+      0.05555555555555555
+    ],
+    "observed_count": 4,
+    "total_occurrences": 18
+  },
+  "past_failures": {
+    "pool_id": "bag_past_failures",
+    "expressions": [
+      "past failure"
+    ],
+    "counts": [
+      2
+    ],
+    "probs": [
+      1.0
+    ],
+    "observed_count": 1,
+    "total_occurrences": 2
+  },
+  "personal_loan": {
+    "pool_id": "bag_personal_loan",
+    "expressions": [
+      "no personal loan",
+      "personal loan",
+      "loan but no personal",
+      "loan and no personal",
+      "loan",
+      "loan and personal",
+      "did not have personal loan",
+      "loan but personal",
+      "loan no personal",
+      "nor personal loan",
+      "does not have personal loan"
+    ],
+    "counts": [
+      387,
+      67,
+      40,
+      27,
+      9,
+      7,
+      5,
+      5,
+      3,
+      2,
+      1
+    ],
+    "probs": [
+      0.6998191681735986,
+      0.12115732368896925,
+      0.07233273056057866,
+      0.048824593128390596,
+      0.0162748643761302,
+      0.012658227848101266,
+      0.009041591320072333,
+      0.009041591320072333,
+      0.0054249547920434,
+      0.003616636528028933,
+      0.0018083182640144665
+    ],
+    "observed_count": 11,
+    "total_occurrences": 553
+  },
+  "ph": {
+    "pool_id": "bag_ph",
+    "expressions": [
+      "ph",
+      "its ph"
+    ],
+    "counts": [
+      681,
+      8
+    ],
+    "probs": [
+      0.988388969521045,
+      0.011611030478955007
+    ],
+    "observed_count": 2,
+    "total_occurrences": 689
+  },
+  "previous_campaign_outcome": {
+    "pool_id": "bag_previous_campaign_outcome",
+    "expressions": [
+      "outcome of previous campaign",
+      "previous campaign outcome",
+      "previous campaign s outcome",
+      "outcome",
+      "previous campaign outcome was unknown",
+      "previous outcome",
+      "outcome of his previous campaign",
+      "previous campaign whose outcome",
+      "previous campaign outcome are unknown",
+      "outcome from previous campaign",
+      "previous campaign outcome is unknown",
+      "their previous campaign outcome",
+      "previous campaign outcome being unknown",
+      "its outcome",
+      "previous campaign but outcome",
+      "his previous campaign outcome",
+      "previous campaign outcome were unknown",
+      "previous campaign outcome was 'other'",
+      "outcome of their previous campaign",
+      "present previous campaign outcome",
+      "previous campaign with unknown outcome"
+    ],
+    "counts": [
+      259,
+      129,
+      31,
+      22,
+      18,
+      15,
+      14,
+      7,
+      6,
+      5,
+      4,
+      4,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1
+    ],
+    "probs": [
+      0.4868421052631579,
+      0.2424812030075188,
+      0.05827067669172932,
+      0.041353383458646614,
+      0.03383458646616541,
+      0.02819548872180451,
+      0.02631578947368421,
+      0.013157894736842105,
+      0.011278195488721804,
+      0.009398496240601503,
+      0.007518796992481203,
+      0.007518796992481203,
+      0.005639097744360902,
+      0.005639097744360902,
+      0.0037593984962406013,
+      0.0037593984962406013,
+      0.0037593984962406013,
+      0.0037593984962406013,
+      0.0037593984962406013,
+      0.0018796992481203006,
+      0.0018796992481203006
+    ],
+    "observed_count": 21,
+    "total_occurrences": 532
+  },
+  "quality_score": {
+    "pool_id": "bag_quality_score",
+    "expressions": [
+      "quality score",
+      "overall quality score",
+      "its quality score"
+    ],
+    "counts": [
+      684,
+      36,
+      1
+    ],
+    "probs": [
+      0.9486823855755895,
+      0.049930651872399444,
+      0.0013869625520110957
+    ],
+    "observed_count": 3,
+    "total_occurrences": 721
+  },
+  "relative_humidity": {
+    "pool_id": "bag_relative_humidity",
+    "expressions": [
+      "relative humidity",
+      "humidity",
+      "humidity level",
+      "moisture content",
+      "air dampness",
+      "humidity reading",
+      "relative moisture",
+      "atmospheric humidity",
+      "dampness measure",
+      "humidity value",
+      "moisture level"
+    ],
+    "counts": [
+      1124,
+      71,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "probs": [
+      0.9198036006546645,
+      0.05810147299509002,
+      0.0024549918166939444,
+      0.0024549918166939444,
+      0.0024549918166939444,
+      0.0024549918166939444,
+      0.0024549918166939444,
+      0.0024549918166939444,
+      0.0024549918166939444,
+      0.0024549918166939444,
+      0.0024549918166939444
+    ],
+    "observed_count": 11,
+    "total_occurrences": 1222,
+    "provenance": {
+      "llm_generated_count": 9
+    }
+  },
+  "residual_sugar": {
+    "pool_id": "bag_residual_sugar",
+    "expressions": [
+      "its residual sugar",
+      "residual sugar",
+      "present its residual sugar",
+      "residual sugar density ph"
+    ],
+    "counts": [
+      574,
+      84,
+      52,
+      3
+    ],
+    "probs": [
+      0.8050490883590463,
+      0.11781206171107994,
+      0.0729312762973352,
+      0.004207573632538569
+    ],
+    "observed_count": 4,
+    "total_occurrences": 713
+  },
+  "resting_blood_pressure": {
+    "pool_id": "bag_resting_blood_pressure",
+    "expressions": [
+      "his resting blood pressure",
+      "resting blood pressure",
+      "her resting blood pressure"
+    ],
+    "counts": [
+      316,
+      162,
+      158
+    ],
+    "probs": [
+      0.4968553459119497,
+      0.25471698113207547,
+      0.24842767295597484
+    ],
+    "observed_count": 3,
+    "total_occurrences": 636
+  },
+  "school": {
+    "pool_id": "bag_school",
+    "expressions": [
+      "school",
+      "gp school",
+      "ms school"
+    ],
+    "counts": [
+      733,
+      244,
+      76
+    ],
+    "probs": [
+      0.6961063627730294,
+      0.23171889838556506,
+      0.0721747388414055
+    ],
+    "observed_count": 3,
+    "total_occurrences": 1053
+  },
+  "school_support": {
+    "pool_id": "bag_school_support",
+    "expressions": [
+      "support",
+      "no school support",
+      "no support from either school",
+      "school support",
+      "school or family support",
+      "not school support",
+      "school did not provide support",
+      "did not receive school support",
+      "does not receive school support",
+      "school does not provide support",
+      "school and family support",
+      "no additional school support",
+      "school support but family support",
+      "no school or family support",
+      "support but no school",
+      "did not have school support",
+      "no extra school support",
+      "school support no family support",
+      "support but not school",
+      "support from school",
+      "no support from school",
+      "school support family support",
+      "support and no school",
+      "did not receive support from school",
+      "support from either school",
+      "no extra support from school",
+      "school did not provide additional support",
+      "does not receive support from school",
+      "school support and family support",
+      "school support lacked family support",
+      "school support though family support",
+      "school support had family support"
+    ],
+    "counts": [
+      162,
+      139,
+      95,
+      48,
+      45,
+      43,
+      38,
+      38,
+      24,
+      21,
+      20,
+      18,
+      16,
+      15,
+      7,
+      6,
+      5,
+      5,
+      5,
+      4,
+      3,
+      3,
+      3,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+    ],
+    "probs": [
+      0.20822622107969152,
+      0.17866323907455012,
+      0.12210796915167095,
+      0.061696658097686374,
+      0.05784061696658098,
+      0.055269922879177376,
+      0.04884318766066838,
+      0.04884318766066838,
+      0.030848329048843187,
+      0.02699228791773779,
+      0.02570694087403599,
+      0.02313624678663239,
+      0.02056555269922879,
+      0.019280205655526992,
+      0.008997429305912597,
+      0.007712082262210797,
+      0.006426735218508998,
+      0.006426735218508998,
+      0.006426735218508998,
+      0.005141388174807198,
+      0.0038560411311053984,
+      0.0038560411311053984,
+      0.0038560411311053984,
+      0.002570694087403599,
+      0.002570694087403599,
+      0.002570694087403599,
+      0.002570694087403599,
+      0.002570694087403599,
+      0.002570694087403599,
+      0.0012853470437017994,
+      0.0012853470437017994,
+      0.0012853470437017994
+    ],
+    "observed_count": 32,
+    "total_occurrences": 778
+  },
+  "second_grade": {
+    "pool_id": "bag_second_grade",
+    "expressions": [
+      "final grade",
+      "second grade",
+      "first grade was second grade",
+      "first grade on second",
+      "their first grade was second grade",
+      "first grade",
+      "their final grade",
+      "second period grade",
+      "grade",
+      "grade of and second",
+      "second grade and final grade",
+      "first grade was and second grade",
+      "second and final grade",
+      "their second period grade",
+      "grade of second",
+      "grade was and second",
+      "first grade in second",
+      "grade was second",
+      "their first grade",
+      "first grade was while second",
+      "first grade second grade"
+    ],
+    "counts": [
+      611,
+      402,
+      81,
+      59,
+      59,
+      42,
+      37,
+      36,
+      16,
+      16,
+      14,
+      12,
+      10,
+      8,
+      6,
+      4,
+      4,
+      2,
+      2,
+      2,
+      1
+    ],
+    "probs": [
+      0.42907303370786515,
+      0.28230337078651685,
+      0.05688202247191011,
+      0.04143258426966292,
+      0.04143258426966292,
+      0.02949438202247191,
+      0.02598314606741573,
+      0.025280898876404494,
+      0.011235955056179775,
+      0.011235955056179775,
+      0.009831460674157303,
+      0.008426966292134831,
+      0.007022471910112359,
+      0.0056179775280898875,
+      0.004213483146067416,
+      0.0028089887640449437,
+      0.0028089887640449437,
+      0.0014044943820224719,
+      0.0014044943820224719,
+      0.0014044943820224719,
+      0.0007022471910112359
+    ],
+    "observed_count": 21,
+    "total_occurrences": 1424
+  },
+  "study_time_level": {
+    "pool_id": "bag_study_time_level",
+    "expressions": [
+      "study time level",
+      "level",
+      "time was rated at level",
+      "their study time was at level",
+      "study time at level",
+      "time level",
+      "study level"
+    ],
+    "counts": [
+      163,
+      43,
+      8,
+      6,
+      4,
+      2,
+      1
+    ],
+    "probs": [
+      0.7180616740088106,
+      0.1894273127753304,
+      0.03524229074889868,
+      0.02643171806167401,
+      0.01762114537444934,
+      0.00881057268722467,
+      0.004405286343612335
+    ],
+    "observed_count": 7,
+    "total_occurrences": 227
+  },
+  "sulphates": {
+    "pool_id": "bag_sulphates",
+    "expressions": [
+      "sulphate",
+      "sulphate content",
+      "sulphate level",
+      "amount of sulphate",
+      "sulphate measurements",
+      "sulphate concentration",
+      "sulphate readings",
+      "sulphate value",
+      "sulphate presence",
+      "sulphate quantity",
+      "sulphate data"
+    ],
+    "counts": [
+      723,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "probs": [
+      0.9601593625498008,
+      0.00398406374501992,
+      0.00398406374501992,
+      0.00398406374501992,
+      0.00398406374501992,
+      0.00398406374501992,
+      0.00398406374501992,
+      0.00398406374501992,
+      0.00398406374501992,
+      0.00398406374501992,
+      0.00398406374501992
+    ],
+    "observed_count": 11,
+    "total_occurrences": 753,
+    "provenance": {
+      "llm_generated_count": 10
+    }
+  },
+  "temperature_c": {
+    "pool_id": "bag_temperature_c",
+    "expressions": [
+      "ambient temperature",
+      "temperature",
+      "temperature reading",
+      "temperature value",
+      "temperature measurement",
+      "temperature level",
+      "temperature observation",
+      "temperature figure",
+      "temperature data point",
+      "temperature record",
+      "temperature metric"
+    ],
+    "counts": [
+      890,
+      180,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "probs": [
+      0.8113035551504102,
+      0.1640838650865998,
+      0.0027347310847766638,
+      0.0027347310847766638,
+      0.0027347310847766638,
+      0.0027347310847766638,
+      0.0027347310847766638,
+      0.0027347310847766638,
+      0.0027347310847766638,
+      0.0027347310847766638,
+      0.0027347310847766638
+    ],
+    "observed_count": 11,
+    "total_occurrences": 1097,
+    "provenance": {
+      "llm_generated_count": 9
+    }
+  },
+  "term_deposit_subscribed": {
+    "pool_id": "bag_term_deposit_subscribed",
+    "expressions": [
+      "term deposit was not subscribed",
+      "subscribed to term deposit",
+      "not subscribed to term deposit",
+      "term deposit was subscribed",
+      "subscribed",
+      "no term deposit was subscribed"
+    ],
+    "counts": [
+      35,
+      20,
+      5,
+      4,
+      3,
+      2
+    ],
+    "probs": [
+      0.5072463768115942,
+      0.2898550724637681,
+      0.07246376811594203,
+      0.057971014492753624,
+      0.043478260869565216,
+      0.028985507246376812
+    ],
+    "observed_count": 6,
+    "total_occurrences": 69
+  },
+  "volatile_acidity": {
+    "pool_id": "bag_volatile_acidity",
+    "expressions": [
+      "volatile acidity",
+      "acidity of and volatile acidity",
+      "acidity of volatile acidity",
+      "acidity",
+      "acidity of with volatile acidity",
+      "acidity of g l volatile acidity",
+      "acidity volatile acidity",
+      "acidity of but volatile acidity"
+    ],
+    "counts": [
+      762,
+      562,
+      102,
+      93,
+      4,
+      2,
+      2,
+      1
+    ],
+    "probs": [
+      0.4986910994764398,
+      0.36780104712041883,
+      0.06675392670157068,
+      0.06086387434554974,
+      0.002617801047120419,
+      0.0013089005235602095,
+      0.0013089005235602095,
+      0.0006544502617801048
+    ],
+    "observed_count": 8,
+    "total_occurrences": 1528
+  }
+}

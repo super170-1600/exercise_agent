@@ -1,0 +1,29 @@
+datasets:
+- dataset_id: chicago_traffic_crashes
+  domain: traffic_crash
+  language: en
+  path: data/source/tables/public/traffic_crashes_chicago_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    crash_id: crash_record_id
+    crash_time: crash_date
+    speed_limit: posted_speed_limit
+    weather: weather_condition
+    lighting: lighting_condition
+    first_crash_type: first_crash_type
+    road_surface: roadway_surface_cond
+    damage_level: damage
+    most_severe_injury: most_severe_injury
+    total_injuries: injuries_total
+  types:
+    speed_limit: integer
+    total_injuries: integer
+  required_fields: []
+  limit: 200
+  id_column: crash_record_id
+  record_key_column: crash_record_id
+  metadata:
+    upstream_source: https://data.cityofchicago.org/resource/85ca-t3if.csv?$limit=200
+    license: City of Chicago Data Portal Terms of Use
+    sample_sha256: a86388d5be3b4412621fe62f0690c0802ed2d67c6a86f8003d836836e9ad4cc6

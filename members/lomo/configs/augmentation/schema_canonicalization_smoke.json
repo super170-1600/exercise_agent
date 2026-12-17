@@ -1,0 +1,587 @@
+{
+  "relative_humidity": {
+    "source_labels": [
+      "relative humidity"
+    ],
+    "low": [
+      "Relative Humidity"
+    ],
+    "mid": [
+      "atmospheric humidity",
+      "humidity level"
+    ],
+    "high": [
+      "atmospheric humidity"
+    ],
+    "suffixes": [
+      "",
+      "%",
+      " percent",
+      " g/L",
+      " grams per liter",
+      " beats per minute",
+      " mm Hg",
+      "\u00b0C"
+    ],
+    "high_predicates": {
+      " was ": " registered ",
+      " is ": " registers ",
+      " at ": " measured at "
+    }
+  },
+  "carbon_monoxide": {
+    "source_labels": [
+      "carbon monoxide"
+    ],
+    "low": [
+      "Carbon Monoxide"
+    ],
+    "mid": [
+      "co concentration",
+      "carbon monoxide level"
+    ],
+    "high": [
+      "co concentration"
+    ],
+    "suffixes": [
+      "",
+      "%",
+      " percent",
+      " g/L",
+      " grams per liter",
+      " beats per minute",
+      " mm Hg",
+      "\u00b0C"
+    ],
+    "high_predicates": {
+      " was ": " registered ",
+      " is ": " registers ",
+      " at ": " measured at "
+    }
+  },
+  "nitrogen_oxides": {
+    "source_labels": [
+      "nitrogen oxides"
+    ],
+    "low": [],
+    "mid": [
+      "nox concentration",
+      "nitrogen oxide level"
+    ],
+    "high": [
+      "nox concentration"
+    ],
+    "suffixes": [
+      "",
+      "%",
+      " percent",
+      " g/L",
+      " grams per liter",
+      " beats per minute",
+      " mm Hg",
+      "\u00b0C"
+    ],
+    "high_predicates": {
+      " was ": " registered ",
+      " is ": " registers ",
+      " at ": " measured at "
+    }
+  },
+  "benzene": {
+    "source_labels": [
+      "benzene"
+    ],
+    "low": [
+      "Benzene"
+    ],
+    "mid": [
+      "benzene concentration",
+      "benzene level"
+    ],
+    "high": [],
+    "suffixes": [
+      "",
+      "%",
+      " percent",
+      " g/L",
+      " grams per liter",
+      " beats per minute",
+      " mm Hg",
+      "\u00b0C"
+    ],
+    "high_predicates": {
+      " was ": " registered ",
+      " is ": " registers ",
+      " at ": " measured at "
+    }
+  },
+  "temperature_c": {
+    "source_labels": [
+      "temperature"
+    ],
+    "low": [],
+    "mid": [
+      "ambient temperature"
+    ],
+    "high": [
+      "ambient temperature"
+    ],
+    "suffixes": [
+      "",
+      "%",
+      " percent",
+      " g/L",
+      " grams per liter",
+      " beats per minute",
+      " mm Hg",
+      "\u00b0C"
+    ],
+    "high_predicates": {
+      " was ": " registered ",
+      " is ": " registers ",
+      " at ": " measured at "
+    }
+  },
+  "previous_campaign_outcome": {
+    "source_labels": [
+      "previous campaign outcome"
+    ],
+    "low": [
+      "Previous Campaign Outcome"
+    ],
+    "mid": [
+      "outcome of previous campaign"
+    ],
+    "high": [],
+    "suffixes": [
+      "",
+      "%",
+      " percent",
+      " g/L",
+      " grams per liter",
+      " beats per minute",
+      " mm Hg",
+      "\u00b0C"
+    ],
+    "high_predicates": {
+      " was ": " registered ",
+      " is ": " registers ",
+      " at ": " measured at "
+    }
+  },
+  "contact_method": {
+    "source_labels": [
+      "contact method"
+    ],
+    "low": [
+      "Contact Method"
+    ],
+    "mid": [
+      "contact method"
+    ],
+    "high": [],
+    "suffixes": [
+      "",
+      "%",
+      " percent",
+      " g/L",
+      " grams per liter",
+      " beats per minute",
+      " mm Hg",
+      "\u00b0C"
+    ],
+    "high_predicates": {
+      " was ": " registered ",
+      " is ": " registers ",
+      " at ": " measured at "
+    }
+  },
+  "resting_blood_pressure": {
+    "source_labels": [
+      "resting blood pressure"
+    ],
+    "low": [
+      "Resting Blood Pressure"
+    ],
+    "mid": [
+      "resting blood pressure"
+    ],
+    "high": [],
+    "suffixes": [
+      "",
+      "%",
+      " percent",
+      " g/L",
+      " grams per liter",
+      " beats per minute",
+      " mm Hg",
+      "\u00b0C"
+    ],
+    "high_predicates": {
+      " was ": " registered ",
+      " is ": " registers ",
+      " at ": " measured at "
+    }
+  },
+  "max_heart_rate": {
+    "source_labels": [
+      "maximum heart rate"
+    ],
+    "low": [],
+    "mid": [
+      "maximum heart rate"
+    ],
+    "high": [],
+    "suffixes": [
+      "",
+      "%",
+      " percent",
+      " g/L",
+      " grams per liter",
+      " beats per minute",
+      " mm Hg",
+      "\u00b0C"
+    ],
+    "high_predicates": {
+      " was ": " registered ",
+      " is ": " registers ",
+      " at ": " measured at "
+    }
+  },
+  "cholesterol": {
+    "source_labels": [
+      "cholesterol",
+      "cholesterol level"
+    ],
+    "low": [
+      "Cholesterol"
+    ],
+    "mid": [
+      "cholesterol level"
+    ],
+    "high": [],
+    "suffixes": [
+      "",
+      "%",
+      " percent",
+      " g/L",
+      " grams per liter",
+      " beats per minute",
+      " mm Hg",
+      "\u00b0C"
+    ],
+    "high_predicates": {
+      " was ": " registered ",
+      " is ": " registers ",
+      " at ": " measured at "
+    }
+  },
+  "first_grade": {
+    "source_labels": [
+      "first grade"
+    ],
+    "low": [],
+    "mid": [
+      "first period grade"
+    ],
+    "high": [],
+    "suffixes": [
+      "",
+      "%",
+      " percent",
+      " g/L",
+      " grams per liter",
+      " beats per minute",
+      " mm Hg",
+      "\u00b0C"
+    ],
+    "high_predicates": {
+      " was ": " registered ",
+      " is ": " registers ",
+      " at ": " measured at "
+    }
+  },
+  "second_grade": {
+    "source_labels": [
+      "second grade"
+    ],
+    "low": [],
+    "mid": [
+      "second period grade"
+    ],
+    "high": [],
+    "suffixes": [
+      "",
+      "%",
+      " percent",
+      " g/L",
+      " grams per liter",
+      " beats per minute",
+      " mm Hg",
+      "\u00b0C"
+    ],
+    "high_predicates": {
+      " was ": " registered ",
+      " is ": " registers ",
+      " at ": " measured at "
+    }
+  },
+  "study_time_level": {
+    "source_labels": [
+      "study time level"
+    ],
+    "low": [
+      "Study Time Level"
+    ],
+    "mid": [
+      "study time level"
+    ],
+    "high": [],
+    "suffixes": [
+      "",
+      "%",
+      " percent",
+      " g/L",
+      " grams per liter",
+      " beats per minute",
+      " mm Hg",
+      "\u00b0C"
+    ],
+    "high_predicates": {
+      " was ": " registered ",
+      " is ": " registers ",
+      " at ": " measured at "
+    }
+  },
+  "fixed_acidity": {
+    "source_labels": [
+      "fixed acidity"
+    ],
+    "low": [
+      "Fixed Acidity"
+    ],
+    "mid": [
+      "fixed acidity"
+    ],
+    "high": [],
+    "suffixes": [
+      "",
+      "%",
+      " percent",
+      " g/L",
+      " grams per liter",
+      " beats per minute",
+      " mm Hg",
+      "\u00b0C"
+    ],
+    "high_predicates": {
+      " was ": " registered ",
+      " is ": " registers ",
+      " at ": " measured at "
+    }
+  },
+  "volatile_acidity": {
+    "source_labels": [
+      "volatile acidity"
+    ],
+    "low": [
+      "Volatile Acidity"
+    ],
+    "mid": [
+      "volatile acidity"
+    ],
+    "high": [],
+    "suffixes": [
+      "",
+      "%",
+      " percent",
+      " g/L",
+      " grams per liter",
+      " beats per minute",
+      " mm Hg",
+      "\u00b0C"
+    ],
+    "high_predicates": {
+      " was ": " registered ",
+      " is ": " registers ",
+      " at ": " measured at "
+    }
+  },
+  "citric_acid": {
+    "source_labels": [
+      "citric acid"
+    ],
+    "low": [
+      "Citric Acid"
+    ],
+    "mid": [
+      "citric acid level"
+    ],
+    "high": [],
+    "suffixes": [
+      "",
+      "%",
+      " percent",
+      " g/L",
+      " grams per liter",
+      " beats per minute",
+      " mm Hg",
+      "\u00b0C"
+    ],
+    "high_predicates": {
+      " was ": " registered ",
+      " is ": " registers ",
+      " at ": " measured at "
+    }
+  },
+  "residual_sugar": {
+    "source_labels": [
+      "residual sugar"
+    ],
+    "low": [
+      "Residual Sugar"
+    ],
+    "mid": [
+      "residual sugar"
+    ],
+    "high": [],
+    "suffixes": [
+      "",
+      "%",
+      " percent",
+      " g/L",
+      " grams per liter",
+      " beats per minute",
+      " mm Hg",
+      "\u00b0C"
+    ],
+    "high_predicates": {
+      " was ": " registered ",
+      " is ": " registers ",
+      " at ": " measured at "
+    }
+  },
+  "quality_score": {
+    "source_labels": [
+      "quality score"
+    ],
+    "low": [
+      "Quality Score"
+    ],
+    "mid": [
+      "overall quality score"
+    ],
+    "high": [],
+    "suffixes": [
+      "",
+      "%",
+      " percent",
+      " g/L",
+      " grams per liter",
+      " beats per minute",
+      " mm Hg",
+      "\u00b0C"
+    ],
+    "high_predicates": {
+      " was ": " registered ",
+      " is ": " registers ",
+      " at ": " measured at "
+    }
+  },
+  "chlorides": {
+    "source_labels": [
+      "chlorides",
+      "chloride level"
+    ],
+    "low": [
+      "Chlorides"
+    ],
+    "mid": [
+      "chloride level"
+    ],
+    "high": [],
+    "suffixes": [
+      "",
+      "%",
+      " percent",
+      " g/L",
+      " grams per liter",
+      " beats per minute",
+      " mm Hg",
+      "\u00b0C"
+    ],
+    "high_predicates": {
+      " was ": " registered ",
+      " is ": " registers ",
+      " at ": " measured at "
+    },
+    "predicate_agreement": {
+      "chloride level": {
+        " are ": " is "
+      }
+    }
+  },
+  "sulphates": {
+    "source_labels": [
+      "sulphates"
+    ],
+    "low": [
+      "Sulphates"
+    ],
+    "mid": [
+      "sulphate content",
+      "sulphate concentration"
+    ],
+    "high": [],
+    "suffixes": [
+      "",
+      "%",
+      " percent",
+      " g/L",
+      " grams per liter",
+      " beats per minute",
+      " mm Hg",
+      "\u00b0C"
+    ],
+    "high_predicates": {
+      " was ": " registered ",
+      " is ": " registers ",
+      " at ": " measured at "
+    },
+    "predicate_agreement": {
+      "sulphate content": {
+        " are ": " is "
+      },
+      "sulphate concentration": {
+        " are ": " is "
+      }
+    }
+  },
+  "alcohol": {
+    "source_labels": [
+      "alcohol"
+    ],
+    "low": [
+      "Alcohol"
+    ],
+    "mid": [
+      "alcohol level"
+    ],
+    "high": [],
+    "suffixes": [
+      "",
+      "%",
+      " percent",
+      " g/L",
+      " grams per liter",
+      " beats per minute",
+      " mm Hg",
+      "\u00b0C"
+    ],
+    "high_predicates": {
+      " was ": " registered ",
+      " is ": " registers ",
+      " at ": " measured at "
+    }
+  }
+}

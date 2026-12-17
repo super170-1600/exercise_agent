@@ -1,0 +1,121 @@
+multi_record_ratio: 0.0
+domains:
+  education:
+    entities:
+      people: [林晓雨, 周然, Maya Chen, Noah Patel, Amara Lewis]
+      organizations: [青禾学习中心, 远帆学院, Alder Learning Hub, Beacon Academy]
+    fields:
+      student_name: {type: person}
+      attendance_rate: {type: integer, range: [65, 100]}
+      review_date: {type: date}
+      institution_name: {type: organization}
+      session_time: {type: time}
+  medical:
+    entities:
+      people: [周宁, 陈安, Aisha Khan, Daniel Moore]
+      organizations: [海岚门诊部, 新桥医院, Cedar Clinic, Northway Hospital]
+    fields:
+      patient_name: {type: person}
+      visit_date: {type: date}
+      temperature_c: {type: number, range: [35.8, 39.8], digits: 1}
+      admission_status: {type: boolean}
+      hospital_name: {type: organization}
+  ecommerce:
+    entities:
+      people: [林悦, Omar Reed, Priya Shah]
+      organizations: [青岚商贸, Pine Retail, Harbor Market]
+    fields:
+      order_id: {type: id}
+      refund_amount: {type: money, currency: GBP, range: [8, 8500]}
+      refund_status: {type: enum, values: [completed, approved, pending]}
+      refund_date: {type: date}
+      item_quantity: {type: integer, range: [1, 24]}
+  finance:
+    entities:
+      people: [张晨, Elena Ruiz, Marcus Hill]
+      organizations: [云川金融服务中心, Alder Finance, Meridian Branch]
+    fields:
+      account_holder_name: {type: person}
+      account_number: {type: id}
+      account_status: {type: enum, values: [active, restricted, closed]}
+      balance_amount: {type: money, currency: GBP, range: [50, 90000]}
+      statement_date: {type: date}
+      branch_name: {type: organization}
+  insurance:
+    entities:
+      people: [赵宁, Grace Kim, Theo Martin]
+      organizations: [安澜理赔中心, Summit Claims, Oakline Agency]
+    fields:
+      claim_id: {type: id}
+      claim_status: {type: enum, values: [approved, pending, settled]}
+      reserve_amount: {type: money, currency: GBP, range: [100, 120000]}
+      claim_date: {type: date}
+      agency_name: {type: organization}
+  public_safety:
+    entities:
+      people: [值班员甲, Jordan Lee, Casey Morgan]
+      organizations: [城市应急协调组, Civic Response Unit, North District Team]
+      locations: [东湖街区, River Ward, Central Square]
+    fields:
+      incident_id: {type: id}
+      incident_status: {type: enum, values: [resolved, monitoring, open]}
+      location_name: {type: location}
+      event_date: {type: date}
+      response_team: {type: organization}
+  logistics:
+    entities:
+      people: [调度员林, Avery Cole, Samir Das]
+      organizations: [迅川物流, Blue Route Logistics, Cedar Freight]
+      locations: [临港仓, West Hub, Pine Depot, South Terminal]
+    fields:
+      shipment_id: {type: id}
+      shipment_status: {type: enum, values: [delivered, in_transit, scheduled]}
+      origin_name: {type: location}
+      destination_name: {type: location}
+      dispatch_date: {type: date}
+      item_quantity: {type: integer, range: [1, 80]}
+aliases:
+  education:
+    student_name: {zh: [学生姓名, 学员姓名], en: [student_name, learner_name, student]}
+    attendance_rate: {zh: [出勤率, 到课率], en: [attendance_rate, attendance_percentage]}
+    review_date: {zh: [评估日期, 回顾日期], en: [review_date, assessment_date]}
+    institution_name: {zh: [机构名称, 学习中心], en: [institution_name, learning_centre]}
+    session_time: {zh: [课程时间, 辅导时间], en: [session_time, tutorial_time]}
+  medical:
+    patient_name: {zh: [患者姓名, 就诊人], en: [patient_name, patient]}
+    visit_date: {zh: [就诊日期, 到诊日期], en: [visit_date, appointment_date]}
+    temperature_c: {zh: [体温_摄氏度, 体温], en: [temperature_celsius, temperature]}
+    admission_status: {zh: [入院状态, 是否入院], en: [admission_status, admitted]}
+    hospital_name: {zh: [医疗机构, 医院名称], en: [hospital_name, medical_facility]}
+  ecommerce:
+    order_id: {zh: [订单编号, 订单标识], en: [order_id, order_number]}
+    refund_amount: {zh: [退款金额, 应退金额], en: [refund_amount, refunded_amount]}
+    refund_status: {zh: [退款状态, 处理状态], en: [refund_status, processing_status]}
+    refund_date: {zh: [退款完成日期, 退款日期], en: [refund_date, refund_completion_date]}
+    item_quantity: {zh: [商品数量, 件数], en: [item_quantity, quantity]}
+  finance:
+    account_holder_name: {zh: [账户持有人, 户名], en: [account_holder_name, account_holder]}
+    account_number: {zh: [账户编号, 账号], en: [account_number, account_id]}
+    account_status: {zh: [账户状态, 当前状态], en: [account_status, status]}
+    balance_amount: {zh: [账户余额, 余额金额], en: [balance_amount, account_balance]}
+    statement_date: {zh: [结单日期, 对账日期], en: [statement_date, balance_date]}
+    branch_name: {zh: [服务网点, 分行名称], en: [branch_name, servicing_branch]}
+  insurance:
+    claim_id: {zh: [理赔编号, 案件编号], en: [claim_id, claim_number]}
+    claim_status: {zh: [理赔状态, 案件状态], en: [claim_status, case_status]}
+    reserve_amount: {zh: [准备金金额, 理赔准备金], en: [reserve_amount, claim_reserve]}
+    claim_date: {zh: [报案日期, 理赔日期], en: [claim_date, filing_date]}
+    agency_name: {zh: [理赔机构, 经办机构], en: [agency_name, claims_agency]}
+  public_safety:
+    incident_id: {zh: [事件编号, 警情编号], en: [incident_id, incident_number]}
+    incident_status: {zh: [事件状态, 处置状态], en: [incident_status, response_status]}
+    location_name: {zh: [事发地点, 事件位置], en: [incident_location, location]}
+    event_date: {zh: [事件日期, 发生日期], en: [event_date, incident_date]}
+    response_team: {zh: [响应团队, 处置单位], en: [response_team, responding_unit]}
+  logistics:
+    shipment_id: {zh: [运单编号, 货件编号], en: [shipment_id, tracking_number]}
+    shipment_status: {zh: [运输状态, 货件状态], en: [shipment_status, delivery_status]}
+    origin_name: {zh: [始发地, 起运地点], en: [origin, dispatch_origin]}
+    destination_name: {zh: [目的地, 到达地点], en: [destination, delivery_destination]}
+    dispatch_date: {zh: [发运日期, 派送日期], en: [dispatch_date, shipping_date]}
+    item_quantity: {zh: [货物数量, 件数], en: [item_quantity, package_count]}

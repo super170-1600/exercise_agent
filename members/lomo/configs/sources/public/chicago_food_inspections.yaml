@@ -1,0 +1,26 @@
+datasets:
+- dataset_id: chicago_food_inspections
+  domain: food_safety
+  language: en
+  path: data/source/tables/public/food_safety_chicago_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    inspection_id: inspection_id
+    business_name: dba_name
+    facility_type: facility_type
+    risk_level: risk
+    address: address
+    inspection_date: inspection_date
+    inspection_type: inspection_type
+    inspection_result: results
+    violations: violations
+  types: {}
+  required_fields: []
+  limit: 200
+  id_column: inspection_id
+  record_key_column: inspection_id
+  metadata:
+    upstream_source: https://data.cityofchicago.org/resource/4ijn-s7e5.csv?$limit=200
+    license: City of Chicago Data Portal Terms of Use
+    sample_sha256: b46067b2039a03074e079a258d22b241379dc8ee498be67308d45b686d7fce8e

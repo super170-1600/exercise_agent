@@ -1,0 +1,9 @@
+extends:
+  - model.yaml
+  - output.yaml
+  - ../components/quality.yaml
+  - ../components/augmentation.yaml
+includes:
+  domains: ../models/domains.yaml
+  task: ../models/task.yaml
+source_path: data/source/tables/source_records.jsonl

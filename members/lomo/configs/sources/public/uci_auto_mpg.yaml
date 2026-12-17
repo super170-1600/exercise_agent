@@ -1,0 +1,30 @@
+datasets:
+- dataset_id: uci_auto_mpg
+  domain: auto_mpg
+  encoding: utf-8
+  field_map:
+    acceleration: acceleration
+    car_name: car_name
+    cylinders: cylinders
+    displacement: displacement
+    horsepower: horsepower
+    model_year: model_year
+    mpg: mpg
+    origin: origin
+    weight: weight
+  format: csv
+  language: en
+  limit: 500
+  metadata:
+    domain_cn: automobile specification
+    upstream_source: UCI archive
+  path: data/raw/public/auto_mpg_uci_full.csv
+  required_fields: []
+  types:
+    acceleration: number
+    cylinders: number
+    displacement: number
+    horsepower: number
+    model_year: number
+    mpg: number
+    origin: number

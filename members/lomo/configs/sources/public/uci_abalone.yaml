@@ -1,0 +1,29 @@
+datasets:
+- dataset_id: uci_abalone
+  domain: abalone
+  encoding: utf-8-sig
+  field_map:
+    age_rings: rings
+    sex: sex
+    shell_diameter: diameter
+    shell_height: height
+    shell_length: length
+    shell_weight: shell_weight
+    shucked_weight: shucked_weight
+    whole_weight: whole_weight
+  format: csv
+  language: en
+  limit: 2000
+  metadata:
+    license: UCI
+    upstream_source: UCI
+  path: data/raw/public/abalone_uci_2000.csv
+  required_fields: []
+  types:
+    age_rings: number
+    shell_diameter: number
+    shell_height: number
+    shell_length: number
+    shell_weight: number
+    shucked_weight: number
+    whole_weight: number

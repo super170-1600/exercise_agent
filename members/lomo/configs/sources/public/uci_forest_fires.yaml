@@ -1,0 +1,38 @@
+datasets:
+- dataset_id: uci_forest_fires
+  domain: forest_fires
+  encoding: utf-8
+  field_map:
+    area: area
+    day: day
+    dc: dc
+    dmc: dmc
+    ffmc: ffmc
+    isi: isi
+    month: month
+    rain: rain
+    relative_humidity: relative_humidity
+    temp: temp
+    wind: wind
+    x_coord: x_coord
+    y_coord: y_coord
+  format: csv
+  language: en
+  limit: 500
+  metadata:
+    domain_cn: forest fire weather
+    upstream_source: UCI archive
+  path: data/raw/public/forest_fires_uci_full.csv
+  required_fields: []
+  types:
+    area: number
+    dc: number
+    dmc: number
+    ffmc: number
+    isi: number
+    rain: number
+    relative_humidity: number
+    temp: number
+    wind: number
+    x_coord: number
+    y_coord: number

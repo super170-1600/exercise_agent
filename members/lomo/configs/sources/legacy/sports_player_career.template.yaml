@@ -1,0 +1,36 @@
+datasets:
+- dataset_id: sports_player_career
+  domain: sports_player_career
+  language: en
+  path: data/raw/legacy/sports_player_career_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    player_name: player_name
+    all_star_selections: all_star_selections
+    seasons_played: seasons_played
+    average_points: avg_pts
+    average_efficiency: avg_per
+    peak_points: peak_pts
+    career_win_shares: career_ws
+    career_vorp: career_vorp
+  types:
+    all_star_selections: integer
+    seasons_played: integer
+    average_points: number
+    average_efficiency: number
+    peak_points: number
+    career_win_shares: number
+    career_vorp: number
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_sha256: e292dfd4b734ed8db55c769911da228ade9458d390709a296592a0583ce311ab
+    sample_sha256: 634d6d3c166b9cd6f815f9afe2fd97351fae4e8b964c3bbb9acdaa6db52f268c
+    sample_method: first_200_rows_without_value_synthesis
+  transforms:
+    average_points:
+      name: round
+      digits: 2
+  id_column: player_name
+  record_key_column: player_name

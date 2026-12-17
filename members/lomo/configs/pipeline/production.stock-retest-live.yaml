@@ -1,0 +1,8 @@
+includes:
+  domains: ../models/domains.yaml
+  generation: ../models/generation.stock-retest-live.yaml
+  task: ../models/task.yaml
+  quality: ../models/quality.yaml
+  source: ../sources/legacy/legacy_us_stock_fundamentals.smoke.yaml
+output_root: outputs/runs/stock-retest-live
+collect_all_pairs: true

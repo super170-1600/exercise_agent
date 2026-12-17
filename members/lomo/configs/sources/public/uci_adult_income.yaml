@@ -1,0 +1,27 @@
+datasets:
+- dataset_id: uci_adult_income
+  domain: census_income
+  encoding: utf-8-sig
+  field_map:
+    client_age: age
+    education_level: education
+    education_years: education-num
+    gender: sex
+    income_class: income
+    marital_status: marital-status
+    occupation: occupation
+    race: race
+    weekly_hours: hours-per-week
+    workclass: workclass
+  format: csv
+  language: en
+  limit: 2000
+  metadata:
+    license: CC0 (UCI adult)
+    upstream_source: UCI
+  path: data/raw/public/adult_uci_2000.csv
+  required_fields: []
+  types:
+    client_age: integer
+    education_years: integer
+    weekly_hours: integer

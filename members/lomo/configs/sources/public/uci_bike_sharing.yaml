@@ -1,0 +1,35 @@
+datasets:
+- dataset_id: uci_bike_sharing
+  domain: bike_sharing
+  encoding: utf-8-sig
+  field_map:
+    casual_rentals: casual
+    holiday: holiday
+    humidity: hum
+    record_date: dteday
+    registered_rentals: registered
+    season: season
+    temperature_c: temp
+    total_rentals: cnt
+    weather_condition: weathersit
+    weekday: weekday
+    wind_speed: windspeed
+  format: csv
+  language: en
+  limit: 2000
+  metadata:
+    license: UCI
+    upstream_source: UCI
+  path: data/raw/public/bike_uci_2000.csv
+  required_fields: []
+  types:
+    casual_rentals: integer
+    holiday: integer
+    humidity: number
+    registered_rentals: integer
+    season: integer
+    temperature_c: number
+    total_rentals: integer
+    weather_condition: integer
+    weekday: integer
+    wind_speed: number

@@ -1,0 +1,6 @@
+# Production task composition; Base generation remains unchanged.
+target_count: {min: 1, max: 3}
+competition_count: {min: 0, max: 2}
+selected_fields: [invoice_number, stock_code, quantity, unit_price_gbp]
+selector_fields: [invoice_number, stock_code]
+serializer: markdown_table

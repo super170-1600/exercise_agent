@@ -1,0 +1,37 @@
+datasets:
+- dataset_id: legacy_student_factors
+  domain: student_factors
+  language: en
+  path: data/raw/legacy/legacy_student_factors_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    student_age: age
+    parental_education: parental_education_level
+    family_income: family_income
+    daily_study_hours: daily_study_hours
+    attendance_rate: attendance_rate
+    sleep_hours: sleep_hours
+    stress_level: stress_level
+    motivation_score: motivation_score
+    math_score: math_score
+    reading_score: reading_score
+    writing_score: writing_score
+    pass_status: pass_fail
+  types:
+    student_age: integer
+    family_income: number
+    daily_study_hours: number
+    attendance_rate: number
+    sleep_hours: number
+    stress_level: number
+    motivation_score: number
+    math_score: number
+    reading_score: number
+    writing_score: number
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_sha256: 67e348fec1c3356aaaf225138937b218a3b62514ae09df579e8e62a282e8a4b9
+    sample_sha256: 17ab67e5c8ce6ccac1e0e6e59c807c64d806e41bda5bce1f511d50d3c633950c
+    sample_method: first_200_rows_without_value_synthesis

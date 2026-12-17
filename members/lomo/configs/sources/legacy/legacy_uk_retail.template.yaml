@@ -1,0 +1,27 @@
+datasets:
+- dataset_id: legacy_uk_retail
+  domain: retail_transaction
+  language: en
+  path: data/raw/legacy/legacy_uk_retail_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    invoice_number: InvoiceNo
+    stock_code: StockCode
+    product_description: Description
+    quantity: Quantity
+    invoice_time: InvoiceDate
+    unit_price_gbp: UnitPrice
+    customer_id: CustomerID
+    country: Country
+  types:
+    quantity: integer
+    unit_price_gbp: number
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_sha256: 8b0acb7b598e699a4ecb126785ee7f94cb1d0e40c601370ced8511b4018b8cca
+    sample_sha256: 025d759ec54b7b7415755c76011fbacb7104fc16799edf3c7d547e8b8cea20a1
+    sample_method: first_200_rows_without_value_synthesis
+  id_column: InvoiceNo
+  record_key_column: InvoiceNo

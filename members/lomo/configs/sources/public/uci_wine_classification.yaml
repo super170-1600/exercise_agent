@@ -1,0 +1,39 @@
+datasets:
+- dataset_id: uci_wine_classification
+  domain: wine_classification
+  encoding: utf-8
+  field_map:
+    alcalinity_of_ash: alcalinity_of_ash
+    alcohol: alcohol
+    ash: ash
+    class: class
+    color_intensity: color_intensity
+    flavanoids: flavanoids
+    hue: hue
+    magnesium: magnesium
+    malic_acid: malic_acid
+    nonflavanoid_phenols: nonflavanoid_phenols
+    od280_od315: od280_od315
+    proanthocyanins: proanthocyanins
+    proline: proline
+    total_phenols: total_phenols
+  format: csv
+  language: en
+  limit: 500
+  metadata:
+    domain_cn: wine chemical analysis
+    upstream_source: UCI archive
+  path: data/raw/public/wine_classification_uci_full.csv
+  required_fields: []
+  types:
+    alcalinity_of_ash: number
+    alcohol: number
+    ash: number
+    color_intensity: number
+    flavanoids: number
+    hue: number
+    magnesium: number
+    malic_acid: number
+    nonflavanoid_phenols: number
+    proline: number
+    total_phenols: number

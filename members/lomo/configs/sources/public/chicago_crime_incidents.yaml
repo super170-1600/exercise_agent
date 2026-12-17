@@ -1,0 +1,27 @@
+datasets:
+- dataset_id: chicago_crime_incidents
+  domain: crime_incident
+  language: en
+  path: data/source/tables/public/crime_incidents_chicago_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    case_number: case_number
+    incident_time: date
+    block: block
+    primary_type: primary_type
+    description: description
+    location_type: location_description
+    arrest_made: arrest
+    domestic_related: domestic
+  types:
+    arrest_made: boolean
+    domestic_related: boolean
+  required_fields: []
+  limit: 200
+  id_column: id
+  record_key_column: case_number
+  metadata:
+    upstream_source: https://data.cityofchicago.org/resource/ijzp-q8t2.csv?$limit=200
+    license: City of Chicago Data Portal Terms of Use
+    sample_sha256: 46685cc8300cc70362b9183e74b44f33393dce89cddedba6f81eac8e5e1d269e

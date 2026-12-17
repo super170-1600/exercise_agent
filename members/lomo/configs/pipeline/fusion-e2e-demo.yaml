@@ -1,0 +1,7 @@
+includes:
+  domains: ../models/domains.yaml
+  generation: ../models/generation.yaml
+  task: ../models/task.yaml
+  quality: ../models/quality.yaml
+source_mode: synthetic
+output_root: outputs/fusion_e2e_run/base

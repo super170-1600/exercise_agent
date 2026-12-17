@@ -1,0 +1,8 @@
+# Initial cutoffs, to be validated on the chosen model and dataset.
+# Scores use natural logarithms. Mean is the existing candidate-scoring default.
+scoring:
+  normalization: mean  # mean | sum; changing this requires retuning thresholds
+difficulty:
+  adversarial_margin: 0.0  # margin < 0: negative has the higher score
+  hard_margin: 0.2         # [0, 0.2]
+  medium_margin: 1.0       # (0.2, 1.0]; easy > 1.0

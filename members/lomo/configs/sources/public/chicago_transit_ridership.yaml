@@ -1,0 +1,25 @@
+datasets:
+- dataset_id: chicago_transit_ridership
+  domain: transit_ridership
+  language: en
+  path: data/source/tables/public/transit_ridership_chicago_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    service_date: service_date
+    day_type: day_type
+    bus_boardings: bus
+    rail_boardings: rail_boardings
+    total_rides: total_rides
+  types:
+    bus_boardings: integer
+    rail_boardings: integer
+    total_rides: integer
+  required_fields: []
+  limit: 200
+  id_column: service_date
+  record_key_column: service_date
+  metadata:
+    upstream_source: https://data.cityofchicago.org/resource/6iiy-9s97.csv?$limit=200
+    license: City of Chicago Data Portal Terms of Use
+    sample_sha256: 9d97b80728ba9dfa608ef92b183406ec61ea793d8267d0971ae62d6231e6a0c6

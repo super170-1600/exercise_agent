@@ -1,0 +1,22 @@
+datasets:
+- dataset_id: uci_seeds
+  domain: seeds
+  encoding: utf-8
+  field_map:
+    area: area
+    asymmetry_coefficient: asymmetry_coefficient
+    class: class
+    compactness: compactness
+    length_of_kernel: length_of_kernel
+    length_of_kernel_groove: length_of_kernel_groove
+    perimeter: perimeter
+    width_of_kernel: width_of_kernel
+  format: csv
+  language: en
+  limit: 500
+  metadata:
+    domain_cn: wheat seed measurement
+    upstream_source: UCI archive
+  path: data/raw/public/seeds_uci_full.csv
+  required_fields: []
+  types: {}

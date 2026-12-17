@@ -1,0 +1,28 @@
+datasets:
+- dataset_id: chicago_beach_water_quality
+  domain: water_quality
+  language: en
+  path: data/source/tables/public/beach_water_quality_chicago_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    measurement_id: measurement_id
+    beach_name: beach_name
+    measurement_time: measurement_timestamp
+    water_temperature_c: water_temperature
+    turbidity: turbidity
+    wave_height: wave_height
+    wave_period: wave_period
+  types:
+    water_temperature_c: number
+    turbidity: number
+    wave_height: number
+    wave_period: number
+  required_fields: []
+  limit: 200
+  id_column: measurement_id
+  record_key_column: measurement_id
+  metadata:
+    upstream_source: https://data.cityofchicago.org/resource/qmqz-2xku.csv?$limit=200
+    license: City of Chicago Data Portal Terms of Use
+    sample_sha256: b31d10ef3c86809f5781f3a120e994729710db1001351973eccf15a04669d38e

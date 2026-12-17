@@ -1,0 +1,13 @@
+similarity_threshold: 0.96
+reject_on_placeholder: true
+require_gold_text_evidence: true
+require_global_task_view_id: true
+require_group_id: true
+retry_count: 0
+min_text_characters: 20
+max_text_characters: 6000
+require_language_match: true
+min_unique_sentence_ratio: 0.70
+naturalness_judge:
+  enabled: true
+  parser_retry_count: 1

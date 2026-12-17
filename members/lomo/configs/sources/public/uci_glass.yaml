@@ -1,0 +1,35 @@
+datasets:
+- dataset_id: uci_glass
+  domain: glass
+  encoding: utf-8
+  field_map:
+    aluminum: aluminum
+    barium: barium
+    calcium: calcium
+    class: class
+    id: id
+    iron: iron
+    magnesium: magnesium
+    potassium: potassium
+    refractive_index: refractive_index
+    silicon: silicon
+    sodium: sodium
+  format: csv
+  language: en
+  limit: 500
+  metadata:
+    domain_cn: glass chemical composition
+    upstream_source: UCI archive
+  path: data/raw/public/glass_uci_full.csv
+  required_fields: []
+  types:
+    aluminum: number
+    barium: number
+    calcium: number
+    id: number
+    iron: number
+    magnesium: number
+    potassium: number
+    refractive_index: number
+    silicon: number
+    sodium: number

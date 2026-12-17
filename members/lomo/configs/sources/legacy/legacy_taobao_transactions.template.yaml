@@ -1,0 +1,29 @@
+datasets:
+- dataset_id: legacy_taobao_transactions
+  domain: ecommerce_transaction
+  language: en
+  path: data/raw/legacy/legacy_taobao_transactions_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    invoice_number: invoice_no
+    customer_id: customer_id
+    gender: gender
+    age: age
+    category: category
+    quantity: quantity
+    price: price
+    payment_method: payment_method
+    invoice_date: invoice_date
+  types:
+    age: integer
+    quantity: integer
+    price: number
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_sha256: c6a8cca34dad874aa241fdb9f241b824d3dc2fd779d3c81d7d671e5c9674dd3e
+    sample_sha256: 32aff9e777bdab5e0fee5ecc8a5a46dd6d1702b26c8c5371858b197c3d365cbf
+    sample_method: first_200_rows_without_value_synthesis
+  id_column: invoice_no
+  record_key_column: invoice_no

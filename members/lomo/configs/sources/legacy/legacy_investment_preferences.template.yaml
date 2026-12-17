@@ -1,0 +1,27 @@
+datasets:
+- dataset_id: legacy_investment_preferences
+  domain: investment_preference
+  language: en
+  path: data/raw/legacy/legacy_investment_preferences_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    gender: gender
+    age: age
+    investment_avenues: Investment_Avenues
+    preferred_factor: Factor
+    objective: Objective
+    purpose: Purpose
+    duration: Duration
+    monitoring_frequency: Invest_Monitor
+    expected_return: Expect
+    preferred_avenue: Avenue
+    information_source: Source
+  types:
+    age: integer
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_sha256: 97f5dfae139737aadf52892119abd032f737399177202010b5b0567f68165d3f
+    sample_sha256: 97f5dfae139737aadf52892119abd032f737399177202010b5b0567f68165d3f
+    sample_method: first_200_rows_without_value_synthesis

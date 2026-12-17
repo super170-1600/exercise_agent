@@ -1,0 +1,7 @@
+# Managed CLI derives output_root from experiment.name when not explicit.
+output:
+  directory: outputs
+generated_data:
+  # Null keeps assets isolated under <output_root>/generated.
+  # Set an explicit path such as data/generated for a shared asset root.
+  root: null

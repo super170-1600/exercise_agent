@@ -1,0 +1,7 @@
+includes:
+  domains: ../models/domains.yaml
+  generation: ../models/generation.yaml
+  task: ../models/task.yaml
+  quality: ../models/quality.yaml
+  source: ../sources/all_tables.smoke.template.yaml
+output_root: outputs/runs/tables-smoke

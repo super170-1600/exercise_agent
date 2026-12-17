@@ -1,0 +1,158 @@
+datasets:
+- dataset_id: uci_air_quality
+  domain: air_quality
+  language: en
+  path: data/raw/public/air_quality_uci_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    measurement_date: Date
+    measurement_time: Time
+    carbon_monoxide: CO(GT)
+    benzene: C6H6(GT)
+    nitrogen_oxides: NOx(GT)
+    temperature_c: T
+    relative_humidity: RH
+  types: {}
+  required_fields: []
+  limit: 2
+  metadata:
+    upstream_source: https://archive.ics.uci.edu/dataset/360/air+quality
+    license: See UCI dataset page
+    sample_sha256: 94a4a82902d719cf282df47a51e294034e32a5b53df2875941ac6e78aa709b63
+- dataset_id: uci_wine_quality_red
+  domain: wine_quality
+  language: en
+  path: data/raw/public/wine_quality_uci_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    fixed_acidity: fixed acidity
+    volatile_acidity: volatile acidity
+    citric_acid: citric acid
+    residual_sugar: residual sugar
+    chlorides: chlorides
+    density: density
+    ph: pH
+    sulphates: sulphates
+    alcohol: alcohol
+    quality_score: quality
+  types:
+    fixed_acidity: number
+    volatile_acidity: number
+    citric_acid: number
+    residual_sugar: number
+    chlorides: number
+    density: number
+    ph: number
+    sulphates: number
+    alcohol: number
+    quality_score: number
+  required_fields: []
+  limit: 2
+  metadata:
+    upstream_source: https://archive.ics.uci.edu/dataset/186/wine+quality
+    license: CC BY 4.0
+    sample_sha256: b956634f5355f3f022d6bdc721219cc53403700acf41b5c1e1fbcbcf7a65ffa2
+- dataset_id: uci_bank_marketing
+  domain: bank_marketing
+  language: en
+  path: data/raw/public/bank_marketing_uci_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    client_age: age
+    occupation: job
+    marital_status: marital
+    education_level: education
+    account_balance_eur: balance
+    housing_loan: housing
+    personal_loan: loan
+    contact_method: contact
+    previous_campaign_outcome: poutcome
+    term_deposit_subscribed: y
+  types:
+    client_age: integer
+    account_balance_eur: integer
+  required_fields: []
+  limit: 2
+  metadata:
+    upstream_source: https://archive.ics.uci.edu/dataset/222/bank+marketing
+    license: CC BY 4.0
+    sample_sha256: 1cd2c73c180d137706aaf5e97cf9362e4a50a932f41a202bbd04fcb4115aee27
+- dataset_id: uci_student_performance
+  domain: student_performance
+  language: en
+  path: data/raw/public/student_performance_uci_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    school: school
+    student_age: age
+    study_time_level: studytime
+    past_failures: failures
+    school_support: schoolsup
+    family_support: famsup
+    internet_access: internet
+    absences: absences
+    first_grade: G1
+    second_grade: G2
+    final_grade: G3
+  types:
+    student_age: integer
+    study_time_level: integer
+    past_failures: integer
+    absences: integer
+    first_grade: integer
+    second_grade: integer
+    final_grade: integer
+  required_fields: []
+  limit: 2
+  metadata:
+    upstream_source: https://archive.ics.uci.edu/dataset/320/student+performance
+    license: CC BY 4.0
+    sample_sha256: f217ecc9525c565d17a3cb8d982ea9fbcff849d03662b3820603a3df56125453
+- dataset_id: uci_heart_disease_cleveland
+  domain: heart_disease
+  language: en
+  path: data/raw/public/heart_disease_cleveland_uci_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    patient_age: age
+    sex: sex
+    chest_pain_type: chest_pain_type
+    resting_blood_pressure: resting_blood_pressure
+    cholesterol: cholesterol
+    max_heart_rate: max_heart_rate
+    exercise_angina: exercise_angina
+    diagnosis: diagnosis
+  types:
+    patient_age: integer
+    resting_blood_pressure: integer
+    cholesterol: integer
+    max_heart_rate: integer
+  required_fields: []
+  limit: 2
+  value_maps:
+    sex:
+      '0.0': female
+      '1.0': male
+    chest_pain_type:
+      '1.0': typical angina
+      '2.0': atypical angina
+      '3.0': non-anginal pain
+      '4.0': asymptomatic
+    exercise_angina:
+      '0.0': 'no'
+      '1.0': 'yes'
+    diagnosis:
+      '0': no heart disease detected
+      '1': heart disease level 1
+      '2': heart disease level 2
+      '3': heart disease level 3
+      '4': heart disease level 4
+  metadata:
+    upstream_source: https://archive.ics.uci.edu/dataset/45/heart+disease
+    license: See UCI dataset page
+    sample_sha256: 8d12983a0635c73f8d16d3e0a70a830a3bca94af92652f14373faac099358a82

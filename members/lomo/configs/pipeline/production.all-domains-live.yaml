@@ -1,0 +1,8 @@
+includes:
+  domains: ../models/domains.yaml
+  generation: ../models/generation.all-domains-live.yaml
+  task: ../models/task.yaml
+  quality: ../models/quality.yaml
+  source: ../sources/all_tables.smoke.template.yaml
+output_root: outputs/runs/all-domains-live
+collect_all_pairs: true

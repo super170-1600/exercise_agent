@@ -1,0 +1,22 @@
+datasets:
+  - dataset_id: us_state_finance
+    domain: government_finance
+    language: en
+    path: data/source/tables/legacy/us_state_finance_200.csv
+    format: csv
+    encoding: utf-8-sig
+    id_column: GEO_ID
+    record_key_column: GEO_ID
+    field_map:
+      period: time
+      government_id: GEO_ID
+      government_name: NAME
+      government_type: GOVTYPE_LABEL
+      category: CATEGORY_LABEL
+      fiscal_item: ITEM_CODE_LABEL
+      amount: AMOUNT
+    types: {amount: number}
+    exclude_rows:
+      AMOUNT: ["Amount ($1,000)"]
+    required_fields: []
+    limit: 1

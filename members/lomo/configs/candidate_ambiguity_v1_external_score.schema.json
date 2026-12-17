@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Candidate Ambiguity V1 External Token-Logprob Result",
+  "type": "object",
+  "required": ["sample_id", "target", "probe_model", "candidates"],
+  "properties": {
+    "sample_id": {"type": "string"},
+    "target": {"type": "string"},
+    "probe_model": {"type": "string"},
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["value", "role", "token_logprobs"],
+        "properties": {
+          "value": {"type": "string"},
+          "role": {"enum": ["gold", "competitor"]},
+          "token_logprobs": {
+            "type": "array",
+            "items": {"type": "number"}
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

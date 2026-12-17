@@ -1,0 +1,3 @@
+expression_pool_path: data/generated/expression_pools/current/expression_pools.json
+required_pool_version: v1-clean
+allow_prototype_contaminated: false

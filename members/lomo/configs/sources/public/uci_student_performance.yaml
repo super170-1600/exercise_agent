@@ -1,0 +1,33 @@
+datasets:
+- dataset_id: uci_student_performance
+  domain: student_performance
+  language: en
+  path: data/source/tables/public/student_performance_uci_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    school: school
+    student_age: age
+    study_time_level: studytime
+    past_failures: failures
+    school_support: schoolsup
+    family_support: famsup
+    internet_access: internet
+    absences: absences
+    first_grade: G1
+    second_grade: G2
+    final_grade: G3
+  types:
+    student_age: integer
+    study_time_level: integer
+    past_failures: integer
+    absences: integer
+    first_grade: integer
+    second_grade: integer
+    final_grade: integer
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_source: https://archive.ics.uci.edu/dataset/320/student+performance
+    license: CC BY 4.0
+    sample_sha256: f217ecc9525c565d17a3cb8d982ea9fbcff849d03662b3820603a3df56125453

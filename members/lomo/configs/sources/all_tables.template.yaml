@@ -1,0 +1,814 @@
+datasets:
+- dataset_id: chicago_affordable_housing
+  domain: affordable_housing
+  language: en
+  path: data/source/tables/public/affordable_housing_chicago_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    property_name: property_name
+    property_type: property_type
+    community_area: community_area
+    address: address
+    management_company: management_company
+    unit_count: units
+  types:
+    unit_count: integer
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_source: https://data.cityofchicago.org/resource/s6ha-ppgi.csv?$limit=200
+    license: City of Chicago Data Portal Terms of Use
+    sample_sha256: 8b15985752bf049cfeefc08b83115d44dd7e3367cb574f6678e5751261451ea0
+- dataset_id: uci_air_quality
+  domain: air_quality
+  language: en
+  path: data/source/tables/public/air_quality_uci_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    measurement_date: Date
+    measurement_time: Time
+    carbon_monoxide: CO(GT)
+    benzene: C6H6(GT)
+    nitrogen_oxides: NOx(GT)
+    temperature_c: T
+    relative_humidity: RH
+  types: {}
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_source: https://archive.ics.uci.edu/dataset/360/air+quality
+    license: See UCI dataset page
+    sample_sha256: 94a4a82902d719cf282df47a51e294034e32a5b53df2875941ac6e78aa709b63
+- dataset_id: uci_bank_marketing
+  domain: bank_marketing
+  language: en
+  path: data/source/tables/public/bank_marketing_uci_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    client_age: age
+    occupation: job
+    marital_status: marital
+    education_level: education
+    account_balance_eur: balance
+    housing_loan: housing
+    personal_loan: loan
+    contact_method: contact
+    previous_campaign_outcome: poutcome
+    term_deposit_subscribed: y
+  types:
+    client_age: integer
+    account_balance_eur: integer
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_source: https://archive.ics.uci.edu/dataset/222/bank+marketing
+    license: CC BY 4.0
+    sample_sha256: 1cd2c73c180d137706aaf5e97cf9362e4a50a932f41a202bbd04fcb4115aee27
+- dataset_id: chicago_beach_water_quality
+  domain: water_quality
+  language: en
+  path: data/source/tables/public/beach_water_quality_chicago_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    measurement_id: measurement_id
+    beach_name: beach_name
+    measurement_time: measurement_timestamp
+    water_temperature_c: water_temperature
+    turbidity: turbidity
+    wave_height: wave_height
+    wave_period: wave_period
+  types:
+    water_temperature_c: number
+    turbidity: number
+    wave_height: number
+    wave_period: number
+  required_fields: []
+  limit: 200
+  id_column: measurement_id
+  record_key_column: measurement_id
+  metadata:
+    upstream_source: https://data.cityofchicago.org/resource/qmqz-2xku.csv?$limit=200
+    license: City of Chicago Data Portal Terms of Use
+    sample_sha256: b31d10ef3c86809f5781f3a120e994729710db1001351973eccf15a04669d38e
+- dataset_id: chicago_building_permits
+  domain: building_permit
+  language: en
+  path: data/source/tables/public/building_permits_chicago_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    permit_id: permit_
+    permit_status: permit_status
+    permit_type: permit_type
+    review_type: review_type
+    application_date: application_start_date
+    issue_date: issue_date
+    work_type: work_type
+    work_description: work_description
+    total_fee: total_fee
+  types:
+    total_fee: number
+  required_fields: []
+  limit: 200
+  id_column: id
+  record_key_column: permit_
+  metadata:
+    upstream_source: https://data.cityofchicago.org/resource/ydr8-5enu.csv?$limit=200
+    license: City of Chicago Data Portal Terms of Use
+    sample_sha256: 5cf38cb947d154288dfb2c129dc1e8f594ef170c19e702ee4e8266fd503565b0
+- dataset_id: chicago_business_licenses
+  domain: business_license
+  language: en
+  path: data/source/tables/public/business_licenses_chicago_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    license_id: license_id
+    legal_name: legal_name
+    business_name: doing_business_as_name
+    address: address
+    license_description: license_description
+    application_type: application_type
+    license_start_date: license_start_date
+    expiration_date: expiration_date
+    license_status: license_status
+  types: {}
+  required_fields: []
+  limit: 200
+  id_column: id
+  record_key_column: license_id
+  metadata:
+    upstream_source: https://data.cityofchicago.org/resource/r5kz-chrr.csv?$limit=200
+    license: City of Chicago Data Portal Terms of Use
+    sample_sha256: af467d0a3334c35d084f7d150763a11dbac4c5682c99b8574dca086cdf305626
+- dataset_id: chicago_crime_incidents
+  domain: crime_incident
+  language: en
+  path: data/source/tables/public/crime_incidents_chicago_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    case_number: case_number
+    incident_time: date
+    block: block
+    primary_type: primary_type
+    description: description
+    location_type: location_description
+    arrest_made: arrest
+    domestic_related: domestic
+  types:
+    arrest_made: boolean
+    domestic_related: boolean
+  required_fields: []
+  limit: 200
+  id_column: id
+  record_key_column: case_number
+  metadata:
+    upstream_source: https://data.cityofchicago.org/resource/ijzp-q8t2.csv?$limit=200
+    license: City of Chicago Data Portal Terms of Use
+    sample_sha256: 46685cc8300cc70362b9183e74b44f33393dce89cddedba6f81eac8e5e1d269e
+- dataset_id: chicago_food_inspections
+  domain: food_safety
+  language: en
+  path: data/source/tables/public/food_safety_chicago_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    inspection_id: inspection_id
+    business_name: dba_name
+    facility_type: facility_type
+    risk_level: risk
+    address: address
+    inspection_date: inspection_date
+    inspection_type: inspection_type
+    inspection_result: results
+    violations: violations
+  types: {}
+  required_fields: []
+  limit: 200
+  id_column: inspection_id
+  record_key_column: inspection_id
+  metadata:
+    upstream_source: https://data.cityofchicago.org/resource/4ijn-s7e5.csv?$limit=200
+    license: City of Chicago Data Portal Terms of Use
+    sample_sha256: b46067b2039a03074e079a258d22b241379dc8ee498be67308d45b686d7fce8e
+- dataset_id: uci_heart_disease_cleveland
+  domain: heart_disease
+  language: en
+  path: data/source/tables/public/heart_disease_cleveland_uci_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    patient_age: age
+    sex: sex
+    chest_pain_type: chest_pain_type
+    resting_blood_pressure: resting_blood_pressure
+    cholesterol: cholesterol
+    max_heart_rate: max_heart_rate
+    exercise_angina: exercise_angina
+    diagnosis: diagnosis
+  types:
+    patient_age: integer
+    resting_blood_pressure: integer
+    cholesterol: integer
+    max_heart_rate: integer
+  required_fields: []
+  limit: 200
+  value_maps:
+    sex:
+      '0.0': female
+      '1.0': male
+    chest_pain_type:
+      '1.0': typical angina
+      '2.0': atypical angina
+      '3.0': non-anginal pain
+      '4.0': asymptomatic
+    exercise_angina:
+      '0.0': 'no'
+      '1.0': 'yes'
+    diagnosis:
+      '0': no heart disease detected
+      '1': heart disease level 1
+      '2': heart disease level 2
+      '3': heart disease level 3
+      '4': heart disease level 4
+  metadata:
+    upstream_source: https://archive.ics.uci.edu/dataset/45/heart+disease
+    license: See UCI dataset page
+    sample_sha256: 8d12983a0635c73f8d16d3e0a70a830a3bca94af92652f14373faac099358a82
+- dataset_id: uci_online_retail
+  domain: retail_transaction
+  language: en
+  path: data/source/tables/public/retail_transactions_uci_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    invoice_number: InvoiceNo
+    stock_code: StockCode
+    product_description: Description
+    quantity: Quantity
+    invoice_time: InvoiceDate
+    unit_price_gbp: UnitPrice
+    customer_id: CustomerID
+    country: Country
+  types:
+    quantity: integer
+    unit_price_gbp: number
+  required_fields: []
+  limit: 200
+  id_column: InvoiceNo
+  record_key_column: InvoiceNo
+  metadata:
+    upstream_source: https://archive.ics.uci.edu/dataset/352/online+retail
+    license: CC BY 4.0
+    sample_sha256: 6dcb478228bd90d204c2fbb73aede5a097d0373c49b336a1bcbc277aee056fec
+- dataset_id: uci_student_performance
+  domain: student_performance
+  language: en
+  path: data/source/tables/public/student_performance_uci_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    school: school
+    student_age: age
+    study_time_level: studytime
+    past_failures: failures
+    school_support: schoolsup
+    family_support: famsup
+    internet_access: internet
+    absences: absences
+    first_grade: G1
+    second_grade: G2
+    final_grade: G3
+  types:
+    student_age: integer
+    study_time_level: integer
+    past_failures: integer
+    absences: integer
+    first_grade: integer
+    second_grade: integer
+    final_grade: integer
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_source: https://archive.ics.uci.edu/dataset/320/student+performance
+    license: CC BY 4.0
+    sample_sha256: f217ecc9525c565d17a3cb8d982ea9fbcff849d03662b3820603a3df56125453
+- dataset_id: chicago_towed_vehicles
+  domain: vehicle_towing
+  language: en
+  path: data/source/tables/public/towed_vehicles_chicago_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    inventory_number: inventory_number
+    tow_date: tow_date
+    vehicle_make: make
+    vehicle_style: style
+    vehicle_model: model
+    vehicle_color: color
+    state: state
+    towed_to_address: towed_to_address
+  types: {}
+  required_fields: []
+  limit: 200
+  id_column: inventory_number
+  record_key_column: inventory_number
+  metadata:
+    upstream_source: https://data.cityofchicago.org/resource/ygr5-vcbg.csv?$limit=200
+    license: City of Chicago Data Portal Terms of Use
+    sample_sha256: 19206ee51c483acea932df866e781c04506c30d4118ceb7f67609423a26b0747
+- dataset_id: chicago_traffic_crashes
+  domain: traffic_crash
+  language: en
+  path: data/source/tables/public/traffic_crashes_chicago_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    crash_id: crash_record_id
+    crash_time: crash_date
+    speed_limit: posted_speed_limit
+    weather: weather_condition
+    lighting: lighting_condition
+    first_crash_type: first_crash_type
+    road_surface: roadway_surface_cond
+    damage_level: damage
+    most_severe_injury: most_severe_injury
+    total_injuries: injuries_total
+  types:
+    speed_limit: integer
+    total_injuries: integer
+  required_fields: []
+  limit: 200
+  id_column: crash_record_id
+  record_key_column: crash_record_id
+  metadata:
+    upstream_source: https://data.cityofchicago.org/resource/85ca-t3if.csv?$limit=200
+    license: City of Chicago Data Portal Terms of Use
+    sample_sha256: a86388d5be3b4412621fe62f0690c0802ed2d67c6a86f8003d836836e9ad4cc6
+- dataset_id: chicago_transit_ridership
+  domain: transit_ridership
+  language: en
+  path: data/source/tables/public/transit_ridership_chicago_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    service_date: service_date
+    day_type: day_type
+    bus_boardings: bus
+    rail_boardings: rail_boardings
+    total_rides: total_rides
+  types:
+    bus_boardings: integer
+    rail_boardings: integer
+    total_rides: integer
+  required_fields: []
+  limit: 200
+  id_column: service_date
+  record_key_column: service_date
+  metadata:
+    upstream_source: https://data.cityofchicago.org/resource/6iiy-9s97.csv?$limit=200
+    license: City of Chicago Data Portal Terms of Use
+    sample_sha256: 9d97b80728ba9dfa608ef92b183406ec61ea793d8267d0971ae62d6231e6a0c6
+- dataset_id: uci_wine_quality_red
+  domain: wine_quality
+  language: en
+  path: data/source/tables/public/wine_quality_uci_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    fixed_acidity: fixed acidity
+    volatile_acidity: volatile acidity
+    citric_acid: citric acid
+    residual_sugar: residual sugar
+    chlorides: chlorides
+    density: density
+    ph: pH
+    sulphates: sulphates
+    alcohol: alcohol
+    quality_score: quality
+  types:
+    fixed_acidity: number
+    volatile_acidity: number
+    citric_acid: number
+    residual_sugar: number
+    chlorides: number
+    density: number
+    ph: number
+    sulphates: number
+    alcohol: number
+    quality_score: number
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_source: https://archive.ics.uci.edu/dataset/186/wine+quality
+    license: CC BY 4.0
+    sample_sha256: b956634f5355f3f022d6bdc721219cc53403700acf41b5c1e1fbcbcf7a65ffa2
+- dataset_id: sports_player_career
+  domain: sports_player_career
+  language: en
+  path: data/source/tables/legacy/sports_player_career_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    player_name: player_name
+    all_star_selections: all_star_selections
+    seasons_played: seasons_played
+    average_points: avg_pts
+    average_efficiency: avg_per
+    peak_points: peak_pts
+    career_win_shares: career_ws
+    career_vorp: career_vorp
+  types:
+    all_star_selections: integer
+    seasons_played: integer
+    average_points: number
+    average_efficiency: number
+    peak_points: number
+    career_win_shares: number
+    career_vorp: number
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_sha256: e292dfd4b734ed8db55c769911da228ade9458d390709a296592a0583ce311ab
+    sample_sha256: 634d6d3c166b9cd6f815f9afe2fd97351fae4e8b964c3bbb9acdaa6db52f268c
+    sample_method: first_200_rows_without_value_synthesis
+  transforms:
+    average_points:
+      name: round
+      digits: 2
+  id_column: player_name
+  record_key_column: player_name
+- dataset_id: sports_player_season
+  domain: sports_player_season
+  language: en
+  path: data/source/tables/legacy/sports_player_season_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    player_id: player_id
+    player_name: player_name
+    season: season
+    team: team
+    position: position
+    games_played: games_played
+    points_per_game: points_per_game
+    assists_per_game: assists_per_game
+    rebounds_per_game: rebounds_per_game
+    salary_million_usd: salary_million_usd
+    all_star: all_star
+  types:
+    games_played: integer
+    points_per_game: number
+    assists_per_game: number
+    rebounds_per_game: number
+    salary_million_usd: number
+    all_star: boolean
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_sha256: 053c0282350dcb763043318e9db44378149f22c436c05fca1b119fc3cb18d039
+    sample_sha256: 9db47fe680d0dbdbb518cb717cb746d3c4be082855249cf028acbc2daf266000
+    sample_method: first_200_rows_without_value_synthesis
+  id_column: player_id
+  record_key_column: player_id
+- dataset_id: sports_team_season
+  domain: sports_team_season
+  language: en
+  path: data/source/tables/legacy/sports_team_season_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    season: season
+    team_id: team_id
+    team_name: team_name
+    conference: conference
+    wins: wins
+    losses: losses
+    win_percentage: win_pct
+    made_playoffs: made_playoffs
+    won_championship: won_championship
+    net_rating: net_rating
+  types:
+    wins: integer
+    losses: integer
+    win_percentage: number
+    made_playoffs: boolean
+    won_championship: boolean
+    net_rating: number
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_sha256: c71991f194627d7e04502a8a5642c52cef8f5dba56c6e08f88a782c0d65b294f
+    sample_sha256: 7826519cb04f0aa7e3f9533e145b7b224bee9b4752d2518fba1ffaa3554d0307
+    sample_method: first_200_rows_without_value_synthesis
+  id_column: team_id
+  record_key_column: team_id
+- dataset_id: legacy_patient_visits
+  domain: patient_visit
+  language: en
+  path: data/source/tables/legacy/legacy_patient_visits_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    patient_id: Patient Id
+    admission_date: Patient Admission Date
+    admission_time: Patient Admission Time
+    gender: Patient Gender
+    age: Patient Age
+    race: Patient Race
+    referred_department: Department Referral
+    admitted: Patient Admission Flag
+    satisfaction_score: Patient Satisfaction Score
+    wait_time: Patient Waittime
+  types:
+    age: integer
+    admitted: boolean
+    satisfaction_score: number
+    wait_time: integer
+  required_fields: []
+  limit: 200
+  value_maps:
+    admitted:
+      Admission: true
+      Not Admission: false
+  metadata:
+    upstream_sha256: 2707a1eba258b6b37c356cd08f3ae863d7451ce8699794e32a6d89f77003ad7b
+    sample_sha256: 6c426c7e78caf3c04a9ae63be8f0f34fdadfe8eb87f6deeb9dfb4d01c0717e46
+    sample_method: first_200_rows_without_value_synthesis
+  id_column: Patient Id
+  record_key_column: Patient Id
+- dataset_id: us_state_finance
+  domain: government_finance
+  language: en
+  path: data/source/tables/legacy/us_state_finance_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    period: time
+    government_id: GEO_ID
+    government_name: NAME
+    government_type: GOVTYPE_LABEL
+    category: CATEGORY_LABEL
+    fiscal_item: ITEM_CODE_LABEL
+    amount: AMOUNT
+  types:
+    amount: number
+  required_fields: []
+  limit: 200
+  exclude_rows:
+    AMOUNT:
+    - Amount ($1,000)
+  metadata:
+    upstream_sha256: 206043c4ab53ba743396907df59da665ad0057d1052de8128aa899e694941349
+    sample_sha256: 778d30e624bd1de41e94193010c67b40e63f627a8bfa2c0511c075818a03d46a
+    sample_method: first_200_rows_without_value_synthesis
+  id_column: GEO_ID
+  record_key_column: GEO_ID
+- dataset_id: us_federal_agency_budget
+  domain: government_budget
+  language: en
+  path: data/source/tables/legacy/us_federal_agency_budget_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    agency_id: agency_id
+    agency_abbreviation: abbreviation
+    agency_name: agency_name
+    fiscal_year: active_fy
+    fiscal_quarter: active_fq
+    outlay_amount: outlay_amount
+    obligated_amount: obligated_amount
+    budget_authority_amount: budget_authority_amount
+    budget_share: percentage_of_total_budget_authority
+  types:
+    fiscal_year: integer
+    fiscal_quarter: integer
+    outlay_amount: number
+    obligated_amount: number
+    budget_authority_amount: number
+    budget_share: number
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_sha256: adb089838584b1640ec415fd084f9abc8c743aaf547dc78b2842fd5620d4ea76
+    sample_sha256: adb089838584b1640ec415fd084f9abc8c743aaf547dc78b2842fd5620d4ea76
+    sample_method: first_200_rows_without_value_synthesis
+  id_column: agency_id
+  record_key_column: agency_id
+- dataset_id: legacy_student_scores
+  domain: student_scores
+  language: en
+  path: data/source/tables/legacy/legacy_student_scores_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    student_id: student_id
+    gender: gender
+    study_hours_per_day: study_hours_per_day
+    attendance_percentage: attendance_percentage
+    assignment_score: assignment_score
+    midterm_score: midterm_score
+    final_exam_score: final_exam_score
+    overall_score: overall_score
+    grade: grade
+  types:
+    study_hours_per_day: number
+    attendance_percentage: number
+    assignment_score: number
+    midterm_score: number
+    final_exam_score: number
+    overall_score: number
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_sha256: 157934a06c091f462dec90478efc9fe8d35d66a8496a41a123986f09d851252b
+    sample_sha256: dd97a95d10d79f606d4ec8deb87b2f26830eb6e8d9fa75e3ca1ae66cac1b2d9f
+    sample_method: first_200_rows_without_value_synthesis
+  id_column: student_id
+  record_key_column: student_id
+- dataset_id: legacy_student_factors
+  domain: student_factors
+  language: en
+  path: data/source/tables/legacy/legacy_student_factors_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    student_age: age
+    parental_education: parental_education_level
+    family_income: family_income
+    daily_study_hours: daily_study_hours
+    attendance_rate: attendance_rate
+    sleep_hours: sleep_hours
+    stress_level: stress_level
+    motivation_score: motivation_score
+    math_score: math_score
+    reading_score: reading_score
+    writing_score: writing_score
+    pass_status: pass_fail
+  types:
+    student_age: integer
+    family_income: number
+    daily_study_hours: number
+    attendance_rate: number
+    sleep_hours: number
+    stress_level: number
+    motivation_score: number
+    math_score: number
+    reading_score: number
+    writing_score: number
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_sha256: 67e348fec1c3356aaaf225138937b218a3b62514ae09df579e8e62a282e8a4b9
+    sample_sha256: 17ab67e5c8ce6ccac1e0e6e59c807c64d806e41bda5bce1f511d50d3c633950c
+    sample_method: first_200_rows_without_value_synthesis
+- dataset_id: legacy_taobao_transactions
+  domain: ecommerce_transaction
+  language: en
+  path: data/source/tables/legacy/legacy_taobao_transactions_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    invoice_number: invoice_no
+    customer_id: customer_id
+    gender: gender
+    age: age
+    category: category
+    quantity: quantity
+    price: price
+    payment_method: payment_method
+    invoice_date: invoice_date
+  types:
+    age: integer
+    quantity: integer
+    price: number
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_sha256: c6a8cca34dad874aa241fdb9f241b824d3dc2fd779d3c81d7d671e5c9674dd3e
+    sample_sha256: 32aff9e777bdab5e0fee5ecc8a5a46dd6d1702b26c8c5371858b197c3d365cbf
+    sample_method: first_200_rows_without_value_synthesis
+  id_column: invoice_no
+  record_key_column: invoice_no
+- dataset_id: legacy_uk_retail
+  domain: retail_transaction
+  language: en
+  path: data/source/tables/legacy/legacy_uk_retail_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    invoice_number: InvoiceNo
+    stock_code: StockCode
+    product_description: Description
+    quantity: Quantity
+    invoice_time: InvoiceDate
+    unit_price_gbp: UnitPrice
+    customer_id: CustomerID
+    country: Country
+  types:
+    quantity: integer
+    unit_price_gbp: number
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_sha256: 8b0acb7b598e699a4ecb126785ee7f94cb1d0e40c601370ced8511b4018b8cca
+    sample_sha256: 025d759ec54b7b7415755c76011fbacb7104fc16799edf3c7d547e8b8cea20a1
+    sample_method: first_200_rows_without_value_synthesis
+  id_column: InvoiceNo
+  record_key_column: InvoiceNo
+- dataset_id: legacy_arxiv_metadata
+  domain: research_paper
+  language: en
+  path: data/source/tables/legacy/legacy_arxiv_metadata_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    paper_id: id
+    title: title
+    category: category
+    category_code: category_code
+    published_date: published_date
+    updated_date: updated_date
+    authors: authors
+    first_author: first_author
+    summary: summary
+    summary_word_count: summary_word_count
+  types:
+    summary_word_count: integer
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_sha256: c82f4f3354d952f1bf73a06bf8f667acc0d94ebf3fde315c977c02d221b5d551
+    sample_sha256: e1255cf44cffc0a3722413fb0fa4283b3f6892d01ed9c407788335963f0b59e3
+    sample_method: first_200_rows_without_value_synthesis
+  transforms:
+    authors: python_list_join
+    first_author: strip_quotes
+  id_column: id
+  record_key_column: id
+- dataset_id: legacy_investment_preferences
+  domain: investment_preference
+  language: en
+  path: data/source/tables/legacy/legacy_investment_preferences_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    gender: gender
+    age: age
+    investment_avenues: Investment_Avenues
+    preferred_factor: Factor
+    objective: Objective
+    purpose: Purpose
+    duration: Duration
+    monitoring_frequency: Invest_Monitor
+    expected_return: Expect
+    preferred_avenue: Avenue
+    information_source: Source
+  types:
+    age: integer
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_sha256: 97f5dfae139737aadf52892119abd032f737399177202010b5b0567f68165d3f
+    sample_sha256: 97f5dfae139737aadf52892119abd032f737399177202010b5b0567f68165d3f
+    sample_method: first_200_rows_without_value_synthesis
+- dataset_id: legacy_us_stock_fundamentals
+  domain: stock_fundamentals
+  language: en
+  path: data/source/tables/legacy/legacy_us_stock_fundamentals_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    ticker: ticker
+    period_start: period_start
+    period_end: period_end
+    return_percentage: return_pct
+    market_cap: market_cap
+    price_earnings_ratio: pe_ttm
+    operating_margin: operating_margin
+    net_margin: net_margin
+    return_on_equity: return_on_equity
+    revenue_ttm: revenue_ttm
+    dividend_yield: dividend_yield
+  types:
+    return_percentage: number
+    market_cap: number
+    price_earnings_ratio: number
+    operating_margin: number
+    net_margin: number
+    return_on_equity: number
+    revenue_ttm: number
+    dividend_yield: number
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_sha256: 7322d02867801ec5df80777579afc003e4df9ee74cededd9bb394299a18ed5b1
+    sample_sha256: a7f86db724b7453a19d4f6fd0582871398fc295de16f4b990c6b62bb60b7e59d
+    sample_method: first_200_rows_without_value_synthesis
+  id_column: ticker
+  record_key_column: ticker

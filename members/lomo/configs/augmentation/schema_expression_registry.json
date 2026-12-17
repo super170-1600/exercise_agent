@@ -1,0 +1,617 @@
+{
+  "version": "schema-expression-registry-1",
+  "source_config": "configs/sources/multitable-base-sft.yaml",
+  "domains": {
+    "affordable_housing": {
+      "source_table": "data/source/tables/public/affordable_housing_chicago_200.csv",
+      "fields": {
+        "property_name": {
+          "source_column": "property_name",
+          "value_type": "string",
+          "unit": "",
+          "unit_basis": "not_applicable",
+          "low": {
+            "expressions": [
+              "property name"
+            ]
+          },
+          "mid": {
+            "expressions": [
+              "name used for the property",
+              "property designation"
+            ]
+          },
+          "high": {
+            "templates": [
+              "The property known as {value} is",
+              "The property called {value} is"
+            ]
+          },
+          "source_forms": [
+            "{value} is"
+          ],
+          "explicit_template": "The property, whose {expression} is {value}, is",
+          "review_status": "draft_for_smoke_review",
+          "constraints": "Single-record field-bound edit only; preserve all surrounding text and exact value surface."
+        },
+        "unit_count": {
+          "source_column": "units",
+          "value_type": "integer",
+          "unit": "",
+          "unit_basis": "not_applicable",
+          "low": {
+            "expressions": [
+              "unit count"
+            ]
+          },
+          "mid": {
+            "expressions": [
+              "number of residential units",
+              "total housing units"
+            ]
+          },
+          "high": {
+            "templates": [
+              "provides {value} residential units",
+              "contains a total of {value} housing units"
+            ]
+          },
+          "source_forms": [
+            "contains {value} units",
+            "has {value} units"
+          ],
+          "explicit_template": "has {value} as its {expression}",
+          "review_status": "draft_for_smoke_review",
+          "constraints": "Single-record field-bound edit only; preserve all surrounding text and exact value surface."
+        },
+        "community_area": {
+          "source_column": "community_area",
+          "value_type": "categorical",
+          "unit": "",
+          "unit_basis": "not_applicable",
+          "low": {
+            "expressions": [
+              "community area"
+            ]
+          },
+          "mid": {
+            "expressions": [
+              "city community district",
+              "named community district"
+            ]
+          },
+          "high": {
+            "templates": [
+              "within the part of the city called {value}",
+              "within the city community known as {value}"
+            ]
+          },
+          "source_forms": [
+            "in the {value} community area"
+          ],
+          "explicit_template": "in the {expression} {value}",
+          "review_status": "draft_for_smoke_review",
+          "constraints": "Single-record field-bound edit only; preserve all surrounding text and exact value surface."
+        },
+        "management_company": {
+          "source_column": "management_company",
+          "value_type": "string",
+          "unit": "",
+          "unit_basis": "not_applicable",
+          "low": {
+            "expressions": [
+              "management company"
+            ]
+          },
+          "mid": {
+            "expressions": [
+              "property management firm",
+              "company managing the property"
+            ]
+          },
+          "high": {
+            "templates": [
+              "is under the management of {value}",
+              "is managed by the firm {value}"
+            ]
+          },
+          "source_forms": [
+            "is managed by {value}"
+          ],
+          "explicit_template": "has {expression} {value}",
+          "review_status": "draft_for_smoke_review",
+          "constraints": "Single-record field-bound edit only; preserve all surrounding text and exact value surface."
+        }
+      }
+    },
+    "traffic_crash": {
+      "source_table": "data/source/tables/public/traffic_crashes_chicago_200.csv",
+      "fields": {
+        "speed_limit": {
+          "source_column": "posted_speed_limit",
+          "value_type": "integer",
+          "unit": "mph",
+          "unit_basis": "Exact mph token required in the bound Base clause; no conversion from km/h.",
+          "low": {
+            "expressions": [
+              "speed limit"
+            ]
+          },
+          "mid": {
+            "expressions": [
+              "posted speed restriction",
+              "maximum permitted speed"
+            ]
+          },
+          "high": {
+            "templates": [
+              "a restriction permitting speeds no higher than {value} {unit}",
+              "a restriction allowing travel at up to {value} {unit}"
+            ]
+          },
+          "source_forms": [
+            "a speed limit of {value} {unit}"
+          ],
+          "explicit_template": "a {expression} set at {value} {unit}",
+          "review_status": "draft_for_smoke_review",
+          "constraints": "Single-record field-bound edit only; preserve all surrounding text and exact value surface."
+        },
+        "damage_level": {
+          "source_column": "damage",
+          "value_type": "categorical",
+          "unit": "",
+          "unit_basis": "not_applicable",
+          "low": {
+            "expressions": [
+              "damage level"
+            ]
+          },
+          "mid": {
+            "expressions": [
+              "reported damage band",
+              "damage cost category"
+            ]
+          },
+          "high": {
+            "templates": [
+              "property losses assessed at {value}",
+              "property losses reported as {value}"
+            ]
+          },
+          "source_forms": [
+            "{value} in damage"
+          ],
+          "explicit_template": "{expression} recorded as {value}",
+          "review_status": "draft_for_smoke_review",
+          "constraints": "Single-record field-bound edit only; preserve all surrounding text and exact value surface."
+        },
+        "road_surface": {
+          "source_column": "roadway_surface_cond",
+          "value_type": "categorical",
+          "unit": "",
+          "unit_basis": "not_applicable",
+          "low": {
+            "expressions": [
+              "road surface"
+            ]
+          },
+          "mid": {
+            "expressions": [
+              "pavement condition",
+              "condition of the roadway"
+            ]
+          },
+          "high": {
+            "templates": [
+              "pavement was {value}",
+              "pavement was described as {value}"
+            ]
+          },
+          "source_forms": [
+            "road surface was {value}"
+          ],
+          "explicit_template": "{expression} was recorded as {value}",
+          "review_status": "draft_for_smoke_review",
+          "constraints": "Single-record field-bound edit only; preserve all surrounding text and exact value surface."
+        },
+        "first_crash_type": {
+          "source_column": "first_crash_type",
+          "value_type": "categorical",
+          "unit": "",
+          "unit_basis": "not_applicable",
+          "low": {
+            "expressions": [
+              "first crash type"
+            ]
+          },
+          "mid": {
+            "expressions": [
+              "initial collision category",
+              "first collision classification"
+            ]
+          },
+          "high": {
+            "templates": [
+              "initial collision was classified as {value}",
+              "initial collision was described as {value}"
+            ]
+          },
+          "source_forms": [
+            "first crash type was a {value}",
+            "first crash type was {value}"
+          ],
+          "explicit_template": "{expression} was recorded as {value}",
+          "review_status": "draft_for_smoke_review",
+          "constraints": "Single-record field-bound edit only; preserve all surrounding text and exact value surface."
+        }
+      }
+    },
+    "retail_transaction": {
+      "source_table": "data/source/tables/public/retail_transactions_uci_200.csv",
+      "fields": {
+        "quantity": {
+          "source_column": "Quantity",
+          "value_type": "integer",
+          "unit": "",
+          "unit_basis": "not_applicable",
+          "low": {
+            "expressions": [
+              "quantity"
+            ]
+          },
+          "mid": {
+            "expressions": [
+              "number of items purchased",
+              "total items bought"
+            ]
+          },
+          "high": {
+            "templates": [
+              "bought {value} units",
+              "bought a total of {value} units"
+            ]
+          },
+          "source_forms": [
+            "purchased {value} units"
+          ],
+          "explicit_template": "purchased {value} units (the {expression})",
+          "review_status": "draft_for_smoke_review",
+          "constraints": "Single-record field-bound edit only; preserve all surrounding text and exact value surface."
+        },
+        "unit_price_gbp": {
+          "source_column": "UnitPrice",
+          "value_type": "currency",
+          "unit": "£",
+          "unit_basis": "Canonical source field unit_price_gbp and exact GBP/sterling source token; GBP is rendered as GBP, not inferred dollars.",
+          "low": {
+            "expressions": [
+              "unit price GBP"
+            ]
+          },
+          "mid": {
+            "expressions": [
+              "price per item in pounds sterling",
+              "per-item cost in pounds sterling"
+            ]
+          },
+          "high": {
+            "templates": [
+              "sold for {unit}{value} per item",
+              "sold for {unit}{value} each"
+            ]
+          },
+          "source_forms": [
+            "priced at {unit}{value} per unit"
+          ],
+          "explicit_template": "sold at a {expression} of {unit}{value}",
+          "review_status": "draft_for_smoke_review",
+          "constraints": "Single-record field-bound edit only; preserve all surrounding text and exact value surface."
+        },
+        "product_description": {
+          "source_column": "Description",
+          "value_type": "string",
+          "unit": "",
+          "unit_basis": "not_applicable",
+          "low": {
+            "expressions": [
+              "product description"
+            ]
+          },
+          "mid": {
+            "expressions": [
+              "item description",
+              "merchandise description"
+            ]
+          },
+          "high": {
+            "templates": [
+              "product described by the words {value}",
+              "product described in the record as {value}"
+            ]
+          },
+          "source_forms": [
+            "product described as {value}"
+          ],
+          "explicit_template": "product with {expression} {value}",
+          "review_status": "draft_for_smoke_review",
+          "constraints": "Single-record field-bound edit only; preserve all surrounding text and exact value surface."
+        },
+        "stock_code": {
+          "source_column": "StockCode",
+          "value_type": "identifier",
+          "unit": "",
+          "unit_basis": "not_applicable",
+          "low": {
+            "expressions": [
+              "stock code"
+            ]
+          },
+          "mid": {
+            "expressions": [
+              "catalogue item identifier",
+              "inventory item identifier"
+            ]
+          },
+          "high": {
+            "templates": [
+              "catalogued as {value}",
+              "listed in the catalogue as {value}"
+            ]
+          },
+          "source_forms": [
+            "stock code {value}"
+          ],
+          "explicit_template": "{expression} recorded as {value}",
+          "review_status": "draft_for_smoke_review",
+          "constraints": "Single-record field-bound edit only; preserve all surrounding text and exact value surface."
+        }
+      }
+    },
+    "patient_visit": {
+      "source_table": "data/source/tables/legacy/legacy_patient_visits_200.csv",
+      "fields": {
+        "wait_time": {
+          "source_column": "Patient Waittime",
+          "value_type": "integer",
+          "unit": "minutes",
+          "unit_basis": "Exact minutes token required in bound Base clause.",
+          "low": {
+            "expressions": [
+              "wait time"
+            ]
+          },
+          "mid": {
+            "expressions": [
+              "waiting duration",
+              "time spent waiting"
+            ]
+          },
+          "high": {
+            "templates": [
+              "the patient spent {value} {unit} waiting",
+              "the patient waited for {value} {unit}"
+            ]
+          },
+          "source_forms": [
+            "her wait time was {value} {unit}",
+            "his wait time was {value} {unit}"
+          ],
+          "explicit_template": "the patient had a {expression} of {value} {unit}",
+          "review_status": "draft_for_smoke_review",
+          "constraints": "Single-record field-bound edit only; preserve all surrounding text and exact value surface."
+        },
+        "patient_id": {
+          "source_column": "Patient Id",
+          "value_type": "identifier",
+          "unit": "",
+          "unit_basis": "not_applicable",
+          "low": {
+            "expressions": [
+              "patient ID"
+            ]
+          },
+          "mid": {
+            "expressions": [
+              "patient record identifier",
+              "identifier assigned to the patient"
+            ]
+          },
+          "high": {
+            "templates": [
+              ", identified in the records as {value},",
+              ", identified in the patient records as {value},"
+            ]
+          },
+          "source_forms": [
+            ", patient ID {value},"
+          ],
+          "explicit_template": ", {expression} recorded as {value},",
+          "review_status": "draft_for_smoke_review",
+          "constraints": "Single-record field-bound edit only; preserve all surrounding text and exact value surface."
+        },
+        "referred_department": {
+          "source_column": "Department Referral",
+          "value_type": "categorical",
+          "unit": "",
+          "unit_basis": "not_applicable",
+          "low": {
+            "expressions": [
+              "referred department"
+            ]
+          },
+          "mid": {
+            "expressions": [
+              "department receiving the referral",
+              "referral destination department"
+            ]
+          },
+          "high": {
+            "templates": [
+              "was directed to {value} through a referral",
+              "received a referral to {value}"
+            ]
+          },
+          "source_forms": [
+            "was referred to {value}"
+          ],
+          "explicit_template": "had {expression} recorded as {value}",
+          "review_status": "draft_for_smoke_review",
+          "constraints": "Single-record field-bound edit only; preserve all surrounding text and exact value surface."
+        },
+        "satisfaction_score": {
+          "source_column": "Patient Satisfaction Score",
+          "value_type": "float",
+          "unit": "",
+          "unit_basis": "not_applicable",
+          "low": {
+            "expressions": [
+              "satisfaction score"
+            ]
+          },
+          "mid": {
+            "expressions": [
+              "patient satisfaction rating",
+              "rating of patient satisfaction"
+            ]
+          },
+          "high": {
+            "templates": [
+              "Satisfaction was rated at {value} for this patient",
+              "Satisfaction was assessed at {value} for this patient"
+            ]
+          },
+          "source_forms": [
+            "Her satisfaction score was {value}",
+            "His satisfaction score was {value}",
+            "The satisfaction score was {value}"
+          ],
+          "explicit_template": "The patient had a {expression} of {value}",
+          "review_status": "draft_for_smoke_review",
+          "constraints": "Single-record field-bound edit only; preserve all surrounding text and exact value surface."
+        }
+      }
+    },
+    "stock_fundamentals": {
+      "source_table": "data/source/tables/legacy/legacy_us_stock_fundamentals_200.csv",
+      "fields": {
+        "operating_margin": {
+          "source_column": "operating_margin",
+          "value_type": "percentage",
+          "unit": "%",
+          "unit_basis": "Exact percent suffix in Base required; source values are percent-scale, no multiplication.",
+          "low": {
+            "expressions": [
+              "operating margin"
+            ]
+          },
+          "mid": {
+            "expressions": [
+              "operating profit percentage of revenue",
+              "operating earnings share of revenue"
+            ]
+          },
+          "high": {
+            "templates": [
+              "operating activities yielded {value}{unit} of revenue as profit",
+              "operating profit amounted to {value}{unit} of revenue"
+            ]
+          },
+          "source_forms": [
+            "operating margin was {value}{unit}"
+          ],
+          "explicit_template": "{expression} stood at {value}{unit}",
+          "review_status": "draft_for_smoke_review",
+          "constraints": "Single-record field-bound edit only; preserve all surrounding text and exact value surface."
+        },
+        "net_margin": {
+          "source_column": "net_margin",
+          "value_type": "percentage",
+          "unit": "%",
+          "unit_basis": "Exact percent suffix in Base required; no rescaling.",
+          "low": {
+            "expressions": [
+              "net margin"
+            ]
+          },
+          "mid": {
+            "expressions": [
+              "net profit percentage of revenue",
+              "net earnings share of revenue"
+            ]
+          },
+          "high": {
+            "templates": [
+              "net profit amounted to {value}{unit} of revenue",
+              "net earnings represented {value}{unit} of revenue"
+            ]
+          },
+          "source_forms": [
+            "net margin came in at {value}{unit}",
+            "net margin was {value}{unit}"
+          ],
+          "explicit_template": "{expression} stood at {value}{unit}",
+          "review_status": "draft_for_smoke_review",
+          "constraints": "Single-record field-bound edit only; preserve all surrounding text and exact value surface."
+        },
+        "dividend_yield": {
+          "source_column": "dividend_yield",
+          "value_type": "percentage",
+          "unit": "%",
+          "unit_basis": "Exact percent suffix in Base required; no rescaling.",
+          "low": {
+            "expressions": [
+              "dividend yield"
+            ]
+          },
+          "mid": {
+            "expressions": [
+              "dividend return percentage",
+              "dividends relative to share price"
+            ]
+          },
+          "high": {
+            "templates": [
+              "dividends represented {value}{unit} of the share price",
+              "dividends amounted to {value}{unit} of the share price"
+            ]
+          },
+          "source_forms": [
+            "dividend yield was {value}{unit}"
+          ],
+          "explicit_template": "{expression} stood at {value}{unit}",
+          "review_status": "draft_for_smoke_review",
+          "constraints": "Single-record field-bound edit only; preserve all surrounding text and exact value surface."
+        },
+        "price_earnings_ratio": {
+          "source_column": "pe_ttm",
+          "value_type": "float",
+          "unit": "",
+          "unit_basis": "not_applicable",
+          "low": {
+            "expressions": [
+              "price earnings ratio"
+            ]
+          },
+          "mid": {
+            "expressions": [
+              "price relative to earnings",
+              "share-price-to-earnings multiple"
+            ]
+          },
+          "high": {
+            "templates": [
+              "with shares priced at {value} times earnings per share",
+              "with each share priced at {value} times per-share earnings"
+            ]
+          },
+          "source_forms": [
+            "with a price-to-earnings ratio of {value}"
+          ],
+          "explicit_template": "with a {expression} of {value}",
+          "review_status": "draft_for_smoke_review",
+          "constraints": "Single-record field-bound edit only; preserve all surrounding text and exact value surface."
+        }
+      }
+    }
+  }
+}

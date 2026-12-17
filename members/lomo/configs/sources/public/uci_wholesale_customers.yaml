@@ -1,0 +1,30 @@
+datasets:
+- dataset_id: uci_wholesale_customers
+  domain: wholesale_customers
+  encoding: utf-8
+  field_map:
+    channel: channel
+    delicatessen: delicatessen
+    detergents_paper: detergents_paper
+    fresh: fresh
+    frozen: frozen
+    grocery: grocery
+    milk: milk
+    region: region
+  format: csv
+  language: en
+  limit: 500
+  metadata:
+    domain_cn: wholesale customer spending
+    upstream_source: UCI archive
+  path: data/raw/public/wholesale_customers_uci_full.csv
+  required_fields: []
+  types:
+    channel: number
+    delicatessen: number
+    detergents_paper: number
+    fresh: number
+    frozen: number
+    grocery: number
+    milk: number
+    region: number

@@ -1,0 +1,33 @@
+datasets:
+- dataset_id: sports_team_season
+  domain: sports_team_season
+  language: en
+  path: data/raw/legacy/sports_team_season_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    season: season
+    team_id: team_id
+    team_name: team_name
+    conference: conference
+    wins: wins
+    losses: losses
+    win_percentage: win_pct
+    made_playoffs: made_playoffs
+    won_championship: won_championship
+    net_rating: net_rating
+  types:
+    wins: integer
+    losses: integer
+    win_percentage: number
+    made_playoffs: boolean
+    won_championship: boolean
+    net_rating: number
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_sha256: c71991f194627d7e04502a8a5642c52cef8f5dba56c6e08f88a782c0d65b294f
+    sample_sha256: 7826519cb04f0aa7e3f9533e145b7b224bee9b4752d2518fba1ffaa3554d0307
+    sample_method: first_200_rows_without_value_synthesis
+  id_column: team_id
+  record_key_column: team_id

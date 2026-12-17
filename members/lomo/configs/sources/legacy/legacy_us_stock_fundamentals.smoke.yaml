@@ -1,0 +1,32 @@
+datasets:
+- dataset_id: legacy_us_stock_fundamentals
+  domain: stock_fundamentals
+  language: en
+  path: data/source/tables/legacy/legacy_us_stock_fundamentals_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    ticker: ticker
+    period_start: period_start
+    period_end: period_end
+    return_percentage: return_pct
+    market_cap: market_cap
+    price_earnings_ratio: pe_ttm
+    operating_margin: operating_margin
+    net_margin: net_margin
+    return_on_equity: return_on_equity
+    revenue_ttm: revenue_ttm
+    dividend_yield: dividend_yield
+  types:
+    return_percentage: number
+    market_cap: number
+    price_earnings_ratio: number
+    operating_margin: number
+    net_margin: number
+    return_on_equity: number
+    revenue_ttm: number
+    dividend_yield: number
+  required_fields: []
+  limit: 1
+  id_column: ticker
+  record_key_column: ticker

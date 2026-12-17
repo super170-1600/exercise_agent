@@ -1,0 +1,7 @@
+includes:
+  domains: ../models/domains.yaml
+  generation: ../models/generation.yaml
+  task: ../models/task.yaml
+  quality: ../models/quality.yaml
+  source: ../sources/uci_5datasets.yaml
+output_root: data/uci_mock

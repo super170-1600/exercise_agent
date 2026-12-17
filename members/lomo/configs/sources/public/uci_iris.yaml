@@ -1,0 +1,23 @@
+datasets:
+- dataset_id: uci_iris
+  domain: iris
+  encoding: utf-8
+  field_map:
+    class: class
+    petal_length: petal_length
+    petal_width: petal_width
+    sepal_length: sepal_length
+    sepal_width: sepal_width
+  format: csv
+  language: en
+  limit: 500
+  metadata:
+    domain_cn: iris flower measurement
+    upstream_source: UCI archive
+  path: data/raw/public/iris_uci_full.csv
+  required_fields: []
+  types:
+    petal_length: number
+    petal_width: number
+    sepal_length: number
+    sepal_width: number

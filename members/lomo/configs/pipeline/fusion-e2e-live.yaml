@@ -1,0 +1,7 @@
+includes:
+  domains: ../models/domains.yaml
+  generation: ../models/generation.fusion-e2e-live.yaml
+  task: ../models/task.yaml
+  quality: ../models/quality.yaml
+source_path: outputs/fusion_e2e_run/live_source.jsonl
+output_root: outputs/fusion_e2e_run/live_base

@@ -1,0 +1,23 @@
+# Base uses reverseie.generation.prompts; Gold contains supported reported fields.
+require_full_coverage: false
+single_record: true
+mode: live
+source_count: 1
+provider:
+  mode: live
+  provider: deepseek_official
+  endpoint: https://api.deepseek.com
+  api_key_env: DEEPSEEK_API_KEY
+  model: deepseek-v4-flash
+  thinking:
+    type: enabled
+  reasoning_effort: high
+  allow_provider_fallback: false
+  temperature: 0.0
+  max_output_tokens: 4096
+  max_retry_output_tokens: 8192
+  timeout_seconds: 90
+  max_calls: 15
+  truncation_retry_count: 1
+  audit_dir: outputs/fusion_e2e_run/live_provider_calls
+batch_size: 1

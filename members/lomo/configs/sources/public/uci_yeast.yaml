@@ -1,0 +1,23 @@
+datasets:
+- dataset_id: uci_yeast
+  domain: yeast
+  encoding: utf-8
+  field_map:
+    alm: alm
+    class: class
+    erl: erl
+    gvh: gvh
+    mcg: mcg
+    mit: mit
+    nuc: nuc
+    pox: pox
+    vac: vac
+  format: csv
+  language: en
+  limit: 500
+  metadata:
+    domain_cn: yeast protein localization
+    upstream_source: UCI archive
+  path: data/raw/public/yeast_uci_full.csv
+  required_fields: []
+  types: {}

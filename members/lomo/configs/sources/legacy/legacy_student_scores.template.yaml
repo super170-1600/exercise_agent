@@ -1,0 +1,32 @@
+datasets:
+- dataset_id: legacy_student_scores
+  domain: student_scores
+  language: en
+  path: data/raw/legacy/legacy_student_scores_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    student_id: student_id
+    gender: gender
+    study_hours_per_day: study_hours_per_day
+    attendance_percentage: attendance_percentage
+    assignment_score: assignment_score
+    midterm_score: midterm_score
+    final_exam_score: final_exam_score
+    overall_score: overall_score
+    grade: grade
+  types:
+    study_hours_per_day: number
+    attendance_percentage: number
+    assignment_score: number
+    midterm_score: number
+    final_exam_score: number
+    overall_score: number
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_sha256: 157934a06c091f462dec90478efc9fe8d35d66a8496a41a123986f09d851252b
+    sample_sha256: dd97a95d10d79f606d4ec8deb87b2f26830eb6e8d9fa75e3ca1ae66cac1b2d9f
+    sample_method: first_200_rows_without_value_synthesis
+  id_column: student_id
+  record_key_column: student_id

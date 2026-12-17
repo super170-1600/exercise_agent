@@ -1,0 +1,7 @@
+includes:
+  domains: ../models/domains.yaml
+  generation: ../models/generation.failed-retest-live.yaml
+  task: ../models/task.yaml
+  quality: ../models/quality.yaml
+  source: ../sources/legacy/us_state_finance.smoke.yaml
+output_root: outputs/runs/government-finance-retest-live

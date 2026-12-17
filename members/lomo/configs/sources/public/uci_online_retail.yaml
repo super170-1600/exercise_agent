@@ -1,0 +1,27 @@
+datasets:
+- dataset_id: uci_online_retail
+  domain: retail_transaction
+  language: en
+  path: data/source/tables/public/retail_transactions_uci_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    invoice_number: InvoiceNo
+    stock_code: StockCode
+    product_description: Description
+    quantity: Quantity
+    invoice_time: InvoiceDate
+    unit_price_gbp: UnitPrice
+    customer_id: CustomerID
+    country: Country
+  types:
+    quantity: integer
+    unit_price_gbp: number
+  required_fields: []
+  limit: 200
+  id_column: InvoiceNo
+  record_key_column: InvoiceNo
+  metadata:
+    upstream_source: https://archive.ics.uci.edu/dataset/352/online+retail
+    license: CC BY 4.0
+    sample_sha256: 6dcb478228bd90d204c2fbb73aede5a097d0373c49b336a1bcbc277aee056fec

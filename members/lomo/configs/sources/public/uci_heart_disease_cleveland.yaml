@@ -1,0 +1,45 @@
+datasets:
+- dataset_id: uci_heart_disease_cleveland
+  domain: heart_disease
+  language: en
+  path: data/source/tables/public/heart_disease_cleveland_uci_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    patient_age: age
+    sex: sex
+    chest_pain_type: chest_pain_type
+    resting_blood_pressure: resting_blood_pressure
+    cholesterol: cholesterol
+    max_heart_rate: max_heart_rate
+    exercise_angina: exercise_angina
+    diagnosis: diagnosis
+  types:
+    patient_age: integer
+    resting_blood_pressure: integer
+    cholesterol: integer
+    max_heart_rate: integer
+  required_fields: []
+  limit: 200
+  value_maps:
+    sex:
+      '0.0': female
+      '1.0': male
+    chest_pain_type:
+      '1.0': typical angina
+      '2.0': atypical angina
+      '3.0': non-anginal pain
+      '4.0': asymptomatic
+    exercise_angina:
+      '0.0': 'no'
+      '1.0': 'yes'
+    diagnosis:
+      '0': no heart disease detected
+      '1': heart disease level 1
+      '2': heart disease level 2
+      '3': heart disease level 3
+      '4': heart disease level 4
+  metadata:
+    upstream_source: https://archive.ics.uci.edu/dataset/45/heart+disease
+    license: See UCI dataset page
+    sample_sha256: 8d12983a0635c73f8d16d3e0a70a830a3bca94af92652f14373faac099358a82

@@ -1,0 +1,22 @@
+datasets:
+- dataset_id: uci_air_quality
+  domain: air_quality
+  language: en
+  path: data/source/tables/public/air_quality_uci_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    measurement_date: Date
+    measurement_time: Time
+    carbon_monoxide: CO(GT)
+    benzene: C6H6(GT)
+    nitrogen_oxides: NOx(GT)
+    temperature_c: T
+    relative_humidity: RH
+  types: {}
+  required_fields: []
+  limit: 200
+  metadata:
+    upstream_source: https://archive.ics.uci.edu/dataset/360/air+quality
+    license: See UCI dataset page
+    sample_sha256: 94a4a82902d719cf282df47a51e294034e32a5b53df2875941ac6e78aa709b63

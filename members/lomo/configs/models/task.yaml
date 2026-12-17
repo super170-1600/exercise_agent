@@ -1,0 +1,49 @@
+random_seed: 20260809
+# Final task quota; limited by available unique subsets. Special tasks use this quota.
+task_count_probabilities: {1: 0.15, 2: 0.30, 3: 0.35, 4: 0.20}
+field_count_probabilities: {1: 0.30, 2: 0.30, 3: 0.25, 4: 0.15}
+open_header_ratio: 0.30
+max_open_headers_per_text: 1
+open_header_full_schema_only: true
+instruction_language_ratio: {source_language: 0.85, cross_language: 0.15}
+serializer_probabilities: {direct_json_object: 0.70, columns_rows_json: 0.30}
+output_format_profile: mixed
+output_formats: {markdown_table: 1.0, direct_json_object: 1.0, columns_rows_json: 1.0}
+open_header_intents:
+  education: learner record
+  medical: patient visit record
+  ecommerce: transaction record
+  finance: account record
+  insurance: claim record
+  public_safety: incident record
+  logistics: shipment record
+  affordable_housing: affordable housing property record
+  air_quality: air quality measurement record
+  bank_marketing: banking campaign contact record
+  water_quality: water quality measurement record
+  building_permit: building permit record
+  business_license: business license record
+  crime_incident: public safety incident record
+  food_safety: food inspection record
+  heart_disease: anonymized clinical measurement record
+  retail_transaction: retail transaction record
+  student_performance: student performance record
+  vehicle_towing: vehicle towing record
+  traffic_crash: traffic crash record
+  transit_ridership: transit ridership record
+  wine_quality: product quality measurement record
+  sports_player_career: player career record
+  sports_player_season: player season record
+  sports_team_season: team season record
+  patient_visit: patient visit record
+  government_finance: government finance record
+  government_budget: agency budget record
+  student_scores: student score record
+  student_factors: student factor record
+  ecommerce_transaction: ecommerce transaction record
+  research_paper: research paper metadata record
+  investment_preference: investment preference survey record
+  stock_fundamentals: stock fundamentals record
+
+target_selector_fields:
+  retail_transaction: [stock_code, invoice_number]

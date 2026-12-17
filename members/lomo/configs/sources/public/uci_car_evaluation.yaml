@@ -1,0 +1,21 @@
+datasets:
+- dataset_id: uci_car_evaluation
+  domain: car_evaluation
+  encoding: utf-8
+  field_map:
+    buying: buying
+    class: class
+    doors: doors
+    lug_boot: lug_boot
+    maint: maint
+    persons: persons
+    safety: safety
+  format: csv
+  language: en
+  limit: 500
+  metadata:
+    domain_cn: car evaluation
+    upstream_source: UCI archive
+  path: data/raw/public/car_evaluation_uci_full.csv
+  required_fields: []
+  types: {}

@@ -1,0 +1,18 @@
+version: extreme_v2
+enabled: false
+provider:
+  name: deepseek_official
+  model: deepseek-v4-flash
+  thinking: {type: enabled}
+  reasoning_effort: high
+  allow_provider_fallback: false
+pilot:
+  source_limit: 30
+  max_operator_attempts: 2
+  run_m0: false
+paths:
+  A: [evidence_spread, long_distance, open_schema]
+  B: [evidence_spread, candidate_distractor, open_schema]
+  C: [multi_record_compose, evidence_spread, open_schema]
+  D: [multi_record_compose, evidence_spread, candidate_distractor, open_schema]
+  E: [evidence_spread, long_distance, candidate_distractor, open_schema]

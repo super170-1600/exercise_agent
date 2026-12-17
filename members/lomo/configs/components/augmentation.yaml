@@ -1,0 +1,6 @@
+# Descriptive axes. No algorithm is enabled by a label alone.
+# Non-baseline manifests require a verified existing runner/config mapping.
+augmentation:
+  target_complexity: false
+  background: false
+  competition: false

@@ -1,0 +1,25 @@
+datasets:
+- dataset_id: chicago_towed_vehicles
+  domain: vehicle_towing
+  language: en
+  path: data/source/tables/public/towed_vehicles_chicago_200.csv
+  format: csv
+  encoding: utf-8-sig
+  field_map:
+    inventory_number: inventory_number
+    tow_date: tow_date
+    vehicle_make: make
+    vehicle_style: style
+    vehicle_model: model
+    vehicle_color: color
+    state: state
+    towed_to_address: towed_to_address
+  types: {}
+  required_fields: []
+  limit: 200
+  id_column: inventory_number
+  record_key_column: inventory_number
+  metadata:
+    upstream_source: https://data.cityofchicago.org/resource/ygr5-vcbg.csv?$limit=200
+    license: City of Chicago Data Portal Terms of Use
+    sample_sha256: 19206ee51c483acea932df866e781c04506c30d4118ceb7f67609423a26b0747
